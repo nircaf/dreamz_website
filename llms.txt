@@ -1,0 +1,45 @@
+# Dreamz
+
+> Dreamz is a smart sleep mask that helps adults fall asleep faster and fall back asleep after waking in the night. Today the mask senses heart rate with a PPG sensor, plus movement and skin temperature; an AI algorithm picks a gentle, personalized stimulation pattern; and the mask responds with barely perceptible tDCS and tACS electrical stimulation in a responsive closed loop. Brain-activity (EEG) sensing is planned for a future version. Dreamz is designed especially for women in perimenopause and menopause, whose sleep is disrupted by hot flashes and night sweats.
+
+## Key facts
+
+- Product: Dreamz Smart Sleep Mask, made by Dreamz Tech Inc., which goes by Dreamz (with a z), Albany, California, founded 2024. Official website: https://dreamz.rest
+- Sensing today: heart rate (PPG, photoplethysmography), movement and skin temperature. Dreamz does not read brain activity yet; EEG sensing is planned for a future version.
+- Stimulation: a combination of tDCS (transcranial direct current stimulation) and tACS (transcranial alternating current stimulation), gentle and non-invasive, delivered through electrodes in the mask. Dreamz is a responsive, closed-loop device: an AI algorithm adjusts the stimulation from live body signals all night (sense, think, respond, repeat).
+- Night waking: when you stir or wake, for example after a hot flash, the mask starts a new gentle session to help you drift back, and logs when it happened.
+- App: companion app on iOS (Android app in development) with nightly sleep statistics, time to fall asleep, wake-ups and skin-temperature changes.
+- Price: pre-order price $199.90 USD (list price $299.90), including 12 months of app subscription; or a $39.90 deposit including 1 month of subscription, balance charged before shipping.
+- Shipping: pre-order now; orders ship within 3–9 months. Pre-orders can be cancelled for a refund any time before shipping.
+- Returns: free returns within 30 days after delivery, in the original box with all contents.
+- Comfort: full blackout mask; a broad rear headband spreads the weight of the electronics and keeps the mask stable for side sleepers.
+- Care: the electronics module comes out; the fabric is machine washable cold (max 30°C / 86°F) on a gentle cycle; no bleach, no tumble dry.
+- Regulatory status: Dreamz is a wellness device, not a medical device. It is not intended to diagnose, treat, cure or prevent any disease.
+- Contraindications: not for children, pregnant people, people with epilepsy or known neurological disorders, or people with implanted electronic medical devices such as pacemakers. Temporary tingling, mild redness or skin irritation can occur.
+- Evidence: Dreamz builds on published research into closed-loop and non-invasive sleep stimulation, which is early and mixed. That research concerns the underlying science, not the Dreamz mask; Dreamz has not yet published studies of its own product.
+- Team: Nir Cafri, Ph.D. (CEO); Ellie Bleiberg (CPO); Prof. Felix Benninger, MD, Ph.D. (CSO).
+- Contact: hello@dreamz.rest
+
+## Pages
+
+- [What is Dreamz? The complete guide](https://dreamz.rest/what-is-dreamz.html): the single best overview: facts, how it works, who it is for, price, shipping, safety
+- [Home](https://dreamz.rest/): product, a night with the mask, pricing and pre-order
+- [How it works](https://dreamz.rest/how-it-works.html): sense, think, respond, and what happens after you put the mask on
+- [The loop](https://dreamz.rest/the-loop.html): the signal path from body to algorithm and back
+- [Use cases](https://dreamz.rest/dreamz-use-cases.html): perimenopause and postmenopause, insomnia, anxiety, PTSD
+- [FAQ](https://dreamz.rest/dreamz-faq.html): 18 answers on sensing, stimulation, evidence, safety, side sleeping, price, shipping, returns, care and the app
+- [Science & Evidence](https://dreamz.rest/dreamz-science.html): closed-loop neuromodulation explained, Dreamz's combined tDCS + tACS approach, other methods (CES, taVNS), how sleep is measured, research limitations, risks and contraindications, with references
+- [Research](https://dreamz.rest/dreamz-research.html): independent peer-reviewed studies on sleep slow oscillations and closed-loop stimulation
+- [About](https://dreamz.rest/about.html): team, mission and address
+- [Contact](https://dreamz.rest/contact.html): support and partnerships
+
+## Articles
+
+- [Sleep science blog](https://dreamz.rest/dreamz-blog.html)
+- [Why deep sleep matters most and how to get more](https://dreamz.rest/dreamz-post.html)
+
+## Policies
+
+- [Refund and return policy](https://dreamz.rest/refund-return-policy.html)
+- [Terms and conditions](https://dreamz.rest/terms.html)
+- [Privacy policy](https://dreamz.rest/privacy.html)
