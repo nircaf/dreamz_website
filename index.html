@@ -152,7 +152,7 @@ body.photo-hero .dz-header.dz-header{position:fixed;left:0;right:0;top:0;backgro
 body.photo-hero .dz-header.dz-header.is-solid{background:rgba(255,255,255,.88);border-bottom-color:var(--line);backdrop-filter:saturate(180%) blur(18px);-webkit-backdrop-filter:saturate(180%) blur(18px)}
 
 /* Hero: one full-bleed photo, copy set into the bedding on the left */
-.hero{--linen:#e2e0dc;position:relative;isolation:isolate;min-height:max(640px,100svh);display:flex;align-items:flex-end;overflow:hidden;background:var(--linen)}
+.hero{--linen:#e2e0dc;position:relative;isolation:isolate;min-height:max(640px,100svh);display:flex;align-items:flex-start;overflow:hidden;background:var(--linen)}
 .hero-photo{position:absolute;top:0;right:0;bottom:0;z-index:-2;width:66%;height:100%;object-fit:cover;object-position:50% 28%;display:block}
 /* Vignette sits on the photo only, pulling the eye to the face and mask. */
 .hero::after{content:"";position:absolute;top:0;right:0;bottom:0;z-index:-2;width:66%;pointer-events:none;background:
@@ -160,10 +160,15 @@ body.photo-hero .dz-header.dz-header.is-solid{background:rgba(255,255,255,.88);b
 .hero::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:
   linear-gradient(180deg,rgba(255,255,255,.45) 0,rgba(255,255,255,0) 160px),
   linear-gradient(90deg,var(--linen) 0%,var(--linen) 34.5%,rgba(226,224,220,.75) 37%,rgba(226,224,220,.32) 41.5%,rgba(226,224,220,0) 47%)}
-.hero-inner{width:100%;max-width:1280px;margin:0 auto;padding:140px var(--pad) clamp(56px,9vh,104px)}
-.hero-copy{max-width:560px;display:flex;flex-direction:column;gap:24px}
-.hero h1{margin:0;font-size:clamp(46px,6vw,88px);line-height:.96;font-weight:500;letter-spacing:-.045em;text-wrap:balance}
-.hero p{margin:0;font-size:19px;line-height:1.55;color:#3a3842;max-width:27em}
+/* Copy lives in the linen strip left of her hair (pad .. 46vw), centered in it. Top padding tracks the top of her head
+   in the cover-cropped photo (66vw wide, 3:4 image, object-position y 28%). Font size unchanged from the previous pass. */
+.hero{--fs:clamp(44px,calc((46vw - max(var(--pad),(100vw - 1280px)/2 + var(--pad))) / 4.7),140px)}
+.hero-inner{width:46vw;margin:0;padding:max(112px,calc(28svh - 3.7vw)) 0 clamp(56px,9vh,104px) var(--pad)}
+/* Block is as wide as its headline (3 lines = 4.6em), so it can be centered; 2 lines once the strip fits them. */
+.hero-copy{width:calc(var(--fs) * 4.6);max-width:100%;margin-inline:auto;display:flex;flex-direction:column;gap:24px}
+@media (min-width:1880px){.hero-copy{width:calc(var(--fs) * 7.45)}}
+.hero h1{margin:0;font-size:var(--fs);line-height:.96;font-weight:500;letter-spacing:-.045em;text-wrap:balance}
+.hero p{margin:0;font-size:clamp(17px,1.35vw,21px);line-height:1.55;color:#3a3842;max-width:30em}
 .hero-actions{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
 .app-line{display:flex;align-items:center;gap:14px;flex-wrap:wrap;font-size:14px;color:#3a3842}
 .appstore{display:inline-flex;line-height:0;transition:opacity .2s,transform .2s}.appstore:hover{opacity:.85;transform:translateY(-1px)}.appstore img{height:35px;width:auto;display:block}
@@ -250,15 +255,20 @@ body.photo-hero .dz-header.dz-header.is-solid{background:rgba(255,255,255,.88);b
 .newsletter-status[data-state="error"]{color:#b42318}
 .newsletter-status[data-state="success"]{color:var(--purple)}
 
-@media (max-width:760px){
-  .hero{--ph:min(112vw,480px);min-height:0;display:block}
+/* No linen to the left of her head on narrow or portrait screens: photo on top, copy underneath. */
+@media (max-width:760px),(orientation:portrait){
+  .hero{--ph:min(112vw,62svh);min-height:0;display:block}
   .hero-photo{width:100%;height:var(--ph);bottom:auto;object-position:55% 22%}
   .hero::after{width:100%;height:var(--ph);bottom:auto;background:radial-gradient(ellipse 75% 70% at 55% 45%,rgba(20,16,28,0) 40%,rgba(20,16,28,.2) 75%,rgba(20,16,28,.4) 100%)}
   .hero::before{background:
     linear-gradient(180deg,rgba(255,255,255,.4) 0,rgba(255,255,255,0) 110px),
     linear-gradient(180deg,rgba(226,224,220,0) calc(var(--ph) - 150px),var(--linen) calc(var(--ph) - 10px))}
   .hero-inner{padding-top:calc(var(--ph) - 56px);padding-bottom:52px}
-  .hero-copy{gap:18px}
+  .hero-inner{width:100%;padding-right:var(--pad)}
+  .hero-copy{gap:18px;width:auto}
+  .hero h1{font-size:clamp(38px,10.6vw,72px)}
+}
+@media (max-width:760px){
   .hero p{font-size:17px}
   .timeline li{grid-template-columns:80px minmax(0,1fr);gap:16px;padding:20px 0}
   .timeline span{font-size:21px}
