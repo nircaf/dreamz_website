@@ -68,5 +68,9 @@ Deno.serve(async (req) => {
     return json({ error: "Something went wrong. Please try again." }, 500, origin);
   }
 
-  return json({ ok: true }, 200, origin);
+  if (error?.code === "23505") {
+    return json({ ok: true, already_subscribed: true }, 200, origin);
+  }
+
+  return json({ ok: true, already_subscribed: false }, 200, origin);
 });
