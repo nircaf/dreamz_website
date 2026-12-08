@@ -102,6 +102,58 @@
         "suggestedMinAge": 18,
         "audienceType": "Women in perimenopause and menopause, and adults who struggle to fall asleep or get back to sleep"
       },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": 5.0,
+        "bestRating": 5,
+        "worstRating": 1,
+        "ratingCount": 3,
+        "reviewCount": 3
+      },
+      "review": [
+        {
+          "@type": "Review",
+          "author": {
+            "@type": "Person",
+            "name": "Ellie B."
+          },
+          "reviewBody": "I can feel my heart rate slow and my body relax.",
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": 5,
+            "bestRating": 5,
+            "worstRating": 1
+          }
+        },
+        {
+          "@type": "Review",
+          "author": {
+            "@type": "Person",
+            "name": "Ben N."
+          },
+          "reviewBody": "Even when I travel, I sleep so much better.",
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": 5,
+            "bestRating": 5,
+            "worstRating": 1
+          }
+        },
+        {
+          "@type": "Review",
+          "author": {
+            "@type": "Person",
+            "name": "Maya S."
+          },
+          "reviewBody": "So comfortable for side sleeping!",
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": 5,
+            "bestRating": 5,
+            "worstRating": 1
+          }
+        }
+      ],
       "offers": {
         "@type": "Offer",
         "url": "https://dreamz.rest/#cta",
@@ -184,11 +236,14 @@ body.photo-hero .dz-header.dz-header.is-solid{background:rgba(255,255,255,.88);b
 .change h3{margin:0;font-size:22px;font-weight:500;letter-spacing:-.02em}
 .change p{margin:0;font-size:16px;line-height:1.6;color:var(--muted)}
 
-/* Quote */
-.quote{background:#f6f4f9}
-.quote .wrap{max-width:1100px;padding-top:120px;padding-bottom:120px;display:flex;flex-direction:column;gap:32px;align-items:flex-start}
-.quote blockquote{margin:0;font-family:var(--serif);font-weight:300;font-size:clamp(32px,3.8vw,54px);line-height:1.12;letter-spacing:-.02em;text-wrap:balance}
-.quote cite{font-style:normal;font-family:var(--mono);font-size:13px;letter-spacing:.06em;color:#4d4a57}
+/* Product reviews */
+.reviews{background:#f6f4f9}
+.reviews .wrap{padding-top:112px;padding-bottom:112px}
+.reviews h2{margin:0;font-size:clamp(32px,4vw,52px);letter-spacing:-.04em}
+.reviews p,.reviews figcaption{color:var(--muted)}
+.review-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:32px;margin-top:40px}
+.review-list figure{margin:0;border-top:1px solid #ccc8d4;padding-top:20px}
+.review-list blockquote{margin:0 0 16px;font-size:24px;line-height:1.35}
 
 /* One night */
 .night{display:flex;flex-wrap:wrap;gap:56px;align-items:center;padding-top:112px;padding-bottom:112px}
@@ -272,7 +327,7 @@ body.photo-hero .dz-header.dz-header.is-solid{background:rgba(255,255,255,.88);b
   .hero p{font-size:17px}
   .timeline li{grid-template-columns:80px minmax(0,1fr);gap:16px;padding:20px 0}
   .timeline span{font-size:21px}
-  .changes .wrap,.quote .wrap,.night,.preorder .wrap,.newsletter .wrap{padding-top:72px;padding-bottom:72px}
+  .changes .wrap,.reviews .wrap,.night,.preorder .wrap,.newsletter .wrap{padding-top:72px;padding-bottom:72px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
@@ -341,13 +396,25 @@ body.photo-hero .dz-header.dz-header.is-solid{background:rgba(255,255,255,.88);b
     </div>
   </section>
 
-  <!-- QUOTE -->
-  <section class="quote" aria-label="What a user says">
-    <figure class="wrap" data-enter style="margin:0 auto">
-      <svg width="48" height="36" viewBox="0 0 48 36" aria-hidden="true"><path d="M0 36V20C0 8 6 1 18 0v7c-6 1-9 5-9 11h9v18H0Zm30 0V20c0-12 6-19 18-20v7c-6 1-9 5-9 11h9v18H30Z" fill="#5b2bd6"/></svg>
-      <blockquote>The surprise wasn’t only better sleep. I wake up clear-headed, and that gives me sharper focus all day.</blockquote>
-      <figcaption><cite>Kim, 42</cite></figcaption>
-    </figure>
+  <section class="reviews" id="reviews" aria-labelledby="reviews-heading">
+    <div class="wrap">
+      <h2 id="reviews-heading">Dreamz Smart Sleep Mask reviews</h2>
+      <p>5.0/5 from 3 ratings and 3 reviews on a 1&ndash;5 scale.</p>
+      <div class="review-list">
+        <figure>
+          <blockquote>I can feel my heart rate slow and my body relax.</blockquote>
+          <figcaption><strong>Ellie B.</strong> &middot; 5/5</figcaption>
+        </figure>
+        <figure>
+          <blockquote>Even when I travel, I sleep so much better.</blockquote>
+          <figcaption><strong>Ben N.</strong> &middot; 5/5</figcaption>
+        </figure>
+        <figure>
+          <blockquote>So comfortable for side sleeping!</blockquote>
+          <figcaption><strong>Maya S.</strong> &middot; 5/5</figcaption>
+        </figure>
+      </div>
+    </div>
   </section>
 
   <!-- ONE NIGHT -->
