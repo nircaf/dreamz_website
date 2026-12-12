@@ -147,6 +147,30 @@ Clusters are built pillar-first so internal links work from day one.
 
 Before writing, validate and prioritise with keyword data (Google Search Console once it has data, plus Ahrefs/Semrush or the free Google Keyword Planner). Also run "prompt research": ask ChatGPT, Perplexity and Gemini each target question, and record who gets cited and what's missing.
 
+### 3.5 Weekly RocketBlue articles ("alternatives" and "best-of" pieces)
+RocketBlue sends ready-made articles each week. First batch (2026-12):
+
+| # | RocketBlue title | Pillar | Proposed slug | Note |
+|---|---|---|---|---|
+| 1 | Top Sleep Headphones and Earbuds Alternatives for 2026 | Guides & comparisons | `best-sleep-headphones-earbuds` | Product roundup; add the Dreamz mask as a "different approach" entry, not as a headphone |
+| 2 | Effective Alternatives to CES for Insomnia: Evidence-Based Treatments | Neurotechnology | `alternatives-to-ces-for-insomnia` | **Overlaps with #4**: keep this one about *treatments* (CBT-I, meds, tDCS/tACS, etc.) |
+| 3 | Neurostimulation Wearables for Sleep in 2026 | Neurotechnology | `neurostimulation-wearables-for-sleep` | Natural home for Dreamz; links to the neurotech pillar |
+| 4 | Top FDA-Cleared Sleep Neurostimulation Devices | Neurotechnology | `fda-cleared-sleep-neurostimulation-devices` | Keep this one about *cleared devices only*. **Dreamz is not FDA-cleared and must not appear in the list** (at most, a clearly separated "wellness devices" note) |
+| 5 | Nonhormonal Devices for Menopause Insomnia: Cooling, CBT-I, Neurostimulation | Menopause & sleep | `nonhormonal-devices-menopause-insomnia` | Best fit with our core audience; link it to the menopause pillar |
+
+These articles suit GEO well. People ask AI tools "what are alternatives to X" and "best devices for Y", and AI tools answer from listicles and comparison tables. But they are AI-written, in a YMYL area, and they mention competitors and the FDA. **Every one goes through this gate before publishing:**
+
+1. **Fact-check every claim about another product**: FDA clearance status and indication (check the FDA 510(k)/De Novo database and save the K-number), price, features. A wrong claim about a competitor is a legal risk, not just an SEO problem.
+2. **Check every citation**: the paper exists, the DOI/PubMed link works, and the paper says what the article claims. AI-generated references are often made up.
+3. **Check Dreamz mentions** against `llms.txt`: wellness device, PPG sensing today (no EEG yet), tDCS + tACS, pre-order price, no "treats insomnia" wording.
+4. **Add what only we have**: an expert byline, a medical reviewer, one or two original insights or quotes from Nir/Felix, and our own comparison table. Unedited AI text is generic and the least likely to be cited.
+5. **Avoid overlap.** #2 and #4 target almost the same query; give each a distinct angle and link them to each other. Check every new article against the published list.
+6. **SEO hygiene**: `<title>` ≤ 60 chars (the long RocketBlue title can stay as the H1). Drop "2026" from slugs so URLs last; keep the year in the title and update it yearly. Add a visible "Updated" date.
+7. **Check originality**: make sure the text isn't also published elsewhere (Copyscape or a search for a distinctive sentence).
+8. **Publish**: paste into `blog/posts/<slug>.md` with front matter, run the build script, and run the pre-publish checklist (§5).
+
+Cadence: the RocketBlue batch (~5/week) is more than we can review properly. Publish **2–3 reviewed pieces per week** and queue the rest, rather than publishing all 5 unchecked.
+
 ---
 
 ## 4. GEO playbook (getting cited by AI answer engines)
