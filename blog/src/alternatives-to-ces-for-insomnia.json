@@ -1,0 +1,37 @@
+{
+  "slug": "alternatives-to-ces-for-insomnia",
+  "title": "Alternatives to CES for Insomnia: The Evidence | Dreamz",
+  "h1": "Effective Alternatives to Cranial Electrotherapy Stimulation for Insomnia:",
+  "h1_em": "Evidence-Based Treatments Explained",
+  "card_title": "Effective Alternatives to Cranial Electrotherapy Stimulation for Insomnia",
+  "description": "CES devices like Alpha-Stim are FDA-cleared, but the evidence for insomnia is weak. How CBT-I, light therapy, medication and newer neurostimulation compare.",
+  "card_excerpt": "CES devices are FDA-cleared, but the evidence for insomnia is weak. How CBT-I, light therapy, medication and newer neurostimulation compare.",
+  "category": "Neurotechnology",
+  "published": "2026-12-12",
+  "breadcrumb_name": "Alternatives to CES",
+  "llms_title": "Alternatives to cranial electrotherapy stimulation (CES) for insomnia",
+  "llms_summary": "what the evidence says about CES, CBT-I, light therapy, medication and newer neurostimulation, with FDA status and a comparison table",
+  "meta_topics": "Insomnia · Neurostimulation",
+  "keywords": "cranial electrotherapy stimulation, CES, insomnia, CBT-I, Alpha-Stim, light therapy, tDCS, tACS, sleep neurostimulation",
+  "about": [
+    {"type": "MedicalCondition", "name": "Insomnia"},
+    {"type": "MedicalTherapy", "name": "Cranial electrotherapy stimulation"},
+    {"type": "MedicalTherapy", "name": "Cognitive behavioral therapy for insomnia"}
+  ],
+  "toc": {
+    "ces-limits": "CES and its limits",
+    "cbt-i": "CBT-I: the gold standard",
+    "light-therapy": "Light therapy",
+    "medication": "Medication",
+    "neurostimulation": "Newer neurostimulation",
+    "comparison": "Comparison table",
+    "safety": "Safety",
+    "takeaway": "Choosing what works"
+  },
+  "tags": ["Insomnia", "CES", "CBT-I", "Neurostimulation"],
+  "related": [
+    {"href": "../dreamz-post.html", "label": "Why deep sleep matters"},
+    {"href": "../dreamz-science.html", "label": "Science & Evidence"},
+    {"href": "../dreamz-use-cases.html", "label": "Menopause & sleep"}
+  ]
+}
