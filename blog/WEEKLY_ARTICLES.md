@@ -37,6 +37,35 @@ add new topics in the pillars listed there (menopause sleep first) and say so in
 
 ## 2. Research and write (each article)
 
+You write every article yourself. Use the topic's **title as given** in `blog/topics.md` as the H1
+(split it at the colon into `h1` / `h1_em`), and follow the **team's article template** below. It
+comes from the example article the team provided, and it is the shape of
+`blog/src/alternatives-to-ces-for-insomnia.html`. Copy the structure, not the facts: the original
+example contained claims that were wrong and had to be fixed.
+
+**Team article template (section flow):**
+1. **Relatable intro** (2 paragraphs): name the reader's problem in their words (can't fall asleep,
+   3 a.m. waking, menopause night sweats). Name the thing they're probably considering (the device,
+   method or product category in the title). Promise what the article will cover and that it will
+   compare options honestly, including FDA status and evidence strength.
+2. **Key takeaways** box (our GEO addition, see the structure below).
+3. **The baseline option explained, and its limits** (e.g. "Understanding CES and its limits"): what
+   it is, regulatory status, what independent reviews say, safety.
+4. **One H2 per alternative/option/product** (usually 3–6), from strongest evidence to most
+   experimental. For each: what it is, how it works, evidence (cited), FDA/regulatory status, who it
+   suits, side effects.
+5. **"Comparing Dreamz with other …"** section with a comparison table. Dreamz is one row/entry,
+   described only with `llms.txt` facts. Other products are described fairly and verifiably.
+6. **Safety and contraindications** for the category (including Dreamz's list from `llms.txt` when
+   stimulation is involved), plus "talk to a healthcare professional".
+7. **Practical takeaway: choosing what works for you**: a short numbered list, strongest evidence first.
+   End with one line pointing to a relevant Dreamz page (relative link, not a hard sell).
+8. **FAQ**: 5 questions in the reader's words (definitions, how X works, is X safe, does X help with
+   menopause, how is Dreamz different from X).
+9. **Sources** and the **disclaimer** (our additions).
+
+Title style for new topics: see the note at the top of `blog/topics.md`.
+
 - 1,300–2,200 words (pillar pages 2,500+). Plain HTML body only. The script adds the page chrome.
 - Structure, in order:
   1. 2 short intro paragraphs (hook + what the reader will get).
