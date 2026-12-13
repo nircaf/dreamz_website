@@ -82,6 +82,13 @@
         <a href="index.html">Return to Dreamz</a>
     </main>
   <div data-dreamz-footer></div>
+  <script>
+    // Card-on-file orders: nothing was charged, and Stripe sends no receipt for a saved card.
+    if (new URLSearchParams(location.search).get('plan') === 'card_on_file') {
+      document.querySelector('h1 + p').textContent = "Your card is saved securely with Stripe. You won't be charged until your mask ships.";
+      document.querySelector('.email-note').innerHTML = "We'll email you before your mask ships and before your card is charged <strong>$199.90</strong>.";
+    }
+  </script>
   <script src="assets/site-chrome.js"></script>
 </body>
 </html>

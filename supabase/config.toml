@@ -3,3 +3,7 @@
 # Called anonymously from the public site; the function itself validates input
 # and uses the service role key that Supabase injects at runtime.
 verify_jwt = false
+
+[functions.card-on-file]
+# Public: only opens a Stripe setup-mode Checkout. The secret key stays server-side.
+verify_jwt = false

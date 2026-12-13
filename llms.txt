@@ -9,7 +9,7 @@
 - Stimulation: a combination of tDCS (transcranial direct current stimulation) and tACS (transcranial alternating current stimulation), gentle and non-invasive, delivered through electrodes in the mask. Dreamz is a responsive, closed-loop device: an AI algorithm adjusts the stimulation from live body signals all night (sense, think, respond, repeat).
 - Night waking: when you stir or wake, for example after a hot flash, the mask starts a new gentle session to help you drift back, and logs when it happened.
 - App: companion app on iOS (Android app in development) with nightly sleep statistics, time to fall asleep, wake-ups and skin-temperature changes.
-- Price: pre-order price $199.90 USD (list price $299.90), including 12 months of app subscription; or a $39.90 deposit including 1 month of subscription, balance charged before shipping.
+- Price: pre-order price $199.90 USD (list price $299.90), including 2 years of app subscription; or a $39.90 deposit including 5 months of subscription, balance charged before shipping.
 - Shipping: pre-order now; orders ship within 3–9 months. Pre-orders can be cancelled for a refund any time before shipping.
 - Returns: free returns within 30 days after delivery, in the original box with all contents.
 - Comfort: full blackout mask; a broad rear headband spreads the weight of the electronics and keeps the mask stable for side sleepers.
