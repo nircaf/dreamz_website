@@ -4,10 +4,13 @@
 // STRIPE_SECRET_KEY is a Supabase secret: `supabase secrets set STRIPE_SECRET_KEY=...`.
 
 const ALLOWED_ORIGINS = new Set([
+  "https://dreamz.rest",
+  "https://www.dreamz.rest",
   "https://hypnodreamz.com",
   "https://www.hypnodreamz.com",
   "http://localhost:8000",
   "http://127.0.0.1:8000",
+  "http://localhost:8123",
 ]);
 
 // ponytail: in-stock colors only, keep in sync with data-sold="0" swatches in index.html
@@ -17,7 +20,7 @@ const STRIPE_KEY = Deno.env.get("STRIPE_SECRET_KEY")!;
 
 function corsHeaders(origin: string | null): Record<string, string> {
   return {
-    "Access-Control-Allow-Origin": origin && ALLOWED_ORIGINS.has(origin) ? origin : "https://hypnodreamz.com",
+    "Access-Control-Allow-Origin": origin && ALLOWED_ORIGINS.has(origin) ? origin : "https://dreamz.rest",
     "Access-Control-Allow-Methods": "POST, OPTIONS",
     "Access-Control-Allow-Headers": "content-type",
     "Vary": "Origin",
