@@ -6,6 +6,8 @@ Disallow: /tasks/
 Disallow: /docs/
 Disallow: /supabase/
 Disallow: /Newsletter/
+Disallow: /blog/src/
+Disallow: /scripts/
 Disallow: /*.py$
 Disallow: /*.md$
 Disallow: /*.bat$
