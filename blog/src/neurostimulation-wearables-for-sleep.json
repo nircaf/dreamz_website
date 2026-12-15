@@ -1,0 +1,41 @@
+{
+  "slug": "neurostimulation-wearables-for-sleep",
+  "title": "Neurostimulation Wearables for Sleep in 2026 | Dreamz",
+  "h1": "Neurostimulation Wearables for Sleep in 2026:",
+  "h1_em": "Emerging Alternatives and Innovations",
+  "card_title": "Neurostimulation Wearables for Sleep in 2026",
+  "description": "CES clips, vestibular and vagus nerve stimulation, sound headbands, forehead cooling and closed-loop masks: how each works, the evidence and FDA status.",
+  "card_excerpt": "Wearables that act on sleep, not just track it: how CES, nerve stimulation, sound headbands and cooling work, with evidence and FDA status.",
+  "category": "Sleep neurotechnology",
+  "published": "2026-12-15",
+  "breadcrumb_name": "Neurostimulation wearables",
+  "llms_title": "Neurostimulation wearables for sleep in 2026",
+  "llms_summary": "a landscape of wearables that act on sleep (CES, vestibular and vagus nerve stimulation, closed-loop sound headbands, tDCS/tACS, forehead cooling, closed-loop masks) with evidence, FDA status and a comparison table",
+  "meta_topics": "Sleep neurotechnology · Wearables",
+  "keywords": "neurostimulation wearables, sleep wearables, CES, Alpha-Stim, Modius Sleep, vestibular nerve stimulation, taVNS, closed-loop acoustic stimulation, Elemind, tDCS, tACS, forehead cooling, smart sleep mask",
+  "about": [
+    {"type": "MedicalCondition", "name": "Insomnia"},
+    {"type": "MedicalTherapy", "name": "Cranial electrotherapy stimulation"},
+    {"type": "MedicalTherapy", "name": "Transcranial electrical stimulation"},
+    {"type": "Thing", "name": "Wearable sleep technology"}
+  ],
+  "toc": {
+    "ces": "CES ear clips",
+    "vestibular": "Vestibular stimulation",
+    "cooling": "Forehead cooling",
+    "tavns": "Vagus nerve stimulation",
+    "acoustic": "Sound headbands",
+    "tes": "tDCS and tACS",
+    "closed-loop-masks": "Closed-loop masks",
+    "comparison": "Comparison table",
+    "safety": "Safety",
+    "takeaway": "Choosing what works"
+  },
+  "tags": ["Neurostimulation", "Sleep wearables", "CES", "Closed-loop"],
+  "related": [
+    {"href": "alternatives-to-ces-for-insomnia.html", "label": "Alternatives to CES"},
+    {"href": "../dreamz-science.html", "label": "Science & Evidence"},
+    {"href": "../the-loop.html", "label": "The loop"}
+  ],
+  "replaces_placeholder": "#post-8"
+}

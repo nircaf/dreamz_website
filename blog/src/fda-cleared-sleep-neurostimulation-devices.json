@@ -1,0 +1,41 @@
+{
+  "slug": "fda-cleared-sleep-neurostimulation-devices",
+  "title": "FDA-Cleared Sleep Neurostimulation Devices | Dreamz",
+  "h1": "Top FDA-Cleared Sleep Neurostimulation Devices:",
+  "h1_em": "Alternatives to Cranial Electrotherapy Stimulation for Insomnia",
+  "card_title": "Top FDA-Cleared Sleep Neurostimulation Devices",
+  "description": "Which sleep devices hold FDA authorization for insomnia? Alpha-Stim, Modius Sleep, Genesis Sleep and forehead cooling, with FDA numbers and the evidence.",
+  "card_excerpt": "Which devices hold an FDA insomnia indication? FDA numbers, cleared uses and evidence for CES, vestibular stimulation and forehead cooling.",
+  "category": "Sleep neurotechnology",
+  "published": "2026-12-15",
+  "breadcrumb_name": "FDA-cleared sleep devices",
+  "llms_title": "FDA-cleared sleep neurostimulation devices for insomnia",
+  "llms_summary": "devices with an FDA insomnia indication (Alpha-Stim, Modius Sleep, Genesis Sleep, Cerêve forehead cooling) with FDA numbers, the 2019 CES reclassification, 510(k) vs De Novo vs PMA, evidence, and prescription CBT-I apps",
+  "meta_topics": "Insomnia · FDA · Neurostimulation",
+  "keywords": "FDA-cleared sleep device, insomnia device, cranial electrotherapy stimulation, CES, Alpha-Stim, Modius Sleep, Genesis Sleep, vestibular nerve stimulation, forehead cooling, Ebb, 510(k), De Novo, Somryst, SleepioRx",
+  "about": [
+    {"type": "MedicalCondition", "name": "Insomnia"},
+    {"type": "MedicalTherapy", "name": "Cranial electrotherapy stimulation"},
+    {"type": "MedicalTherapy", "name": "Electrical vestibular nerve stimulation"},
+    {"type": "Thing", "name": "FDA medical device clearance"}
+  ],
+  "toc": {
+    "fda-pathways": "What FDA-cleared means",
+    "ces-2019": "The 2019 CES order",
+    "alpha-stim": "Alpha-Stim",
+    "vestibular": "Modius Sleep and Genesis Sleep",
+    "forehead-cooling": "Forehead cooling",
+    "not-listed": "Not on the list",
+    "comparison": "Comparison table",
+    "digital-cbt-i": "Prescription CBT-I apps",
+    "safety": "Safety",
+    "wellness": "Wellness devices",
+    "takeaway": "Choosing what works"
+  },
+  "tags": ["Insomnia", "FDA", "CES", "Neurostimulation"],
+  "related": [
+    {"href": "alternatives-to-ces-for-insomnia.html", "label": "Alternatives to CES"},
+    {"href": "../dreamz-science.html", "label": "Science & Evidence"},
+    {"href": "../what-is-dreamz.html", "label": "What is Dreamz?"}
+  ]
+}
