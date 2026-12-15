@@ -1,0 +1,37 @@
+{
+  "slug": "best-sleep-masks-for-side-sleepers",
+  "title": "Best Sleep Masks for Side Sleepers (2026) | Dreamz",
+  "h1": "Best Sleep Masks for Side Sleepers in 2026:",
+  "h1_em": "Comfort, Blackout, and Smart Features Compared",
+  "card_title": "Best Sleep Masks for Side Sleepers in 2026",
+  "description": "What makes a sleep mask work for side sleepers, what research says about blocking light, and six masks compared by makers' specs and prices.",
+  "card_excerpt": "What makes a mask work for side sleepers, what the research says about darkness, and six masks compared using makers' published specs.",
+  "category": "Guides & comparisons",
+  "published": "2026-12-15",
+  "breadcrumb_name": "Side-sleeper masks",
+  "llms_title": "Best sleep masks for side sleepers in 2026",
+  "llms_summary": "what makes a mask work for side sleepers, research on light, melatonin and eye masks, and six masks (Manta PRO, Nidra, TEMPUR, Manta SOUND, Therabody SleepMask, Dreamz) compared by makers' specs and prices",
+  "meta_topics": "Sleep masks · Side sleeping",
+  "keywords": "sleep mask for side sleepers, best sleep mask 2026, contoured sleep mask, blackout sleep mask, smart sleep mask, Manta PRO, Nidra, Therabody SleepMask, eye mask sleep research",
+  "about": [
+    {"type": "Thing", "name": "Sleep mask"},
+    {"type": "Thing", "name": "Side sleeping"},
+    {"type": "Thing", "name": "Melatonin"}
+  ],
+  "toc": {
+    "why-masks": "Why wear a mask",
+    "side-sleeper-features": "Side-sleeper features",
+    "contoured-masks": "Contoured masks",
+    "smart-masks": "Smart masks",
+    "comparison": "Comparison table",
+    "safety": "Safety",
+    "takeaway": "Choosing a mask"
+  },
+  "tags": ["Sleep masks", "Side sleeping", "Light and sleep", "Comparisons"],
+  "related": [
+    {"href": "../what-is-dreamz.html", "label": "What is Dreamz?"},
+    {"href": "../dreamz-faq.html", "label": "Dreamz FAQ"},
+    {"href": "../how-it-works.html", "label": "How Dreamz works"}
+  ],
+  "replaces_placeholder": "#post-13"
+}
