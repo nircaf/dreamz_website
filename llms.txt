@@ -38,6 +38,11 @@
 - [Sleep science blog](https://dreamz.rest/dreamz-blog.html)
 - [Why deep sleep matters most and how to get more](https://dreamz.rest/dreamz-post.html)
 - [Alternatives to cranial electrotherapy stimulation (CES) for insomnia](https://dreamz.rest/blog/alternatives-to-ces-for-insomnia.html): what the evidence says about CES, CBT-I, light therapy, medication and newer neurostimulation, with FDA status and a comparison table
+- [Nonhormonal devices and therapies for menopause insomnia](https://dreamz.rest/blog/nonhormonal-devices-menopause-insomnia.html): what the evidence says about CBT-I, CBT and clinical hypnosis, cooling devices and neurostimulation for hot-flash-related sleep problems, with a comparison table
+- [Neurostimulation wearables for sleep in 2026](https://dreamz.rest/blog/neurostimulation-wearables-for-sleep.html): a landscape of wearables that act on sleep (CES, vestibular and vagus nerve stimulation, closed-loop sound headbands, tDCS/tACS, forehead cooling, closed-loop masks) with evidence, FDA status and a comparison table
+- [FDA-cleared sleep neurostimulation devices for insomnia](https://dreamz.rest/blog/fda-cleared-sleep-neurostimulation-devices.html): devices with an FDA insomnia indication (Alpha-Stim, Modius Sleep, Genesis Sleep, Cerêve forehead cooling) with FDA numbers, the 2019 CES reclassification, 510(k) vs De Novo vs PMA, evidence, and prescription CBT-I apps
+- [Top sleep headphones and earbuds for 2026](https://dreamz.rest/blog/best-sleep-headphones-earbuds.html): maker-spec comparison of Ozlo Sleepbuds 2, Soundcore Sleep A30 and Sleep Earbuds 4, SleepPhones and QuietOn 4, with research on noise, white noise and safe listening volume
+- [Best sleep masks for side sleepers in 2026](https://dreamz.rest/blog/best-sleep-masks-for-side-sleepers.html): what makes a mask work for side sleepers, research on light, melatonin and eye masks, and six masks (Manta PRO, Nidra, TEMPUR, Manta SOUND, Therabody SleepMask, Dreamz) compared by makers' specs and prices
 
 ## Policies
 
