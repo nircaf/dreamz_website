@@ -1,0 +1,39 @@
+{
+  "slug": "fall-back-asleep-after-hot-flash",
+  "title": "How to Fall Back Asleep After a Hot Flash | Dreamz",
+  "h1": "How to Fall Back Asleep After a Hot Flash:",
+  "h1_em": "Practical Techniques and Tools Backed by Research",
+  "card_title": "How to Fall Back Asleep After a Hot Flash",
+  "description": "A step-by-step 3 a.m. routine for after a hot flash: cool down, skip the clock, the 20-minute rule, breathing, self-hypnosis and tools, with research.",
+  "card_excerpt": "A 3 a.m. routine for after a hot flash: cool down, skip the clock, the 20-minute rule, breathing, self-hypnosis and helpful tools.",
+  "category": "Menopause & sleep",
+  "published": "2026-12-21",
+  "breadcrumb_name": "Back to sleep after a hot flash",
+  "llms_title": "How to fall back asleep after a hot flash",
+  "llms_summary": "a step-by-step night routine after a hot flash wakes you (cooling, no clock-watching, CBT-I stimulus control, relaxation, self-hypnosis), a 3 a.m. checklist, bedroom setup, tools and when to see a clinician",
+  "meta_topics": "Menopause · Insomnia",
+  "keywords": "fall back asleep after hot flash, night sweats, hot flashes at night, menopause insomnia, stimulus control, CBT-I, clinical hypnosis, paced breathing, 3am waking",
+  "about": [
+    {"type": "MedicalCondition", "name": "Hot flashes"},
+    {"type": "MedicalCondition", "name": "Insomnia"},
+    {"type": "MedicalTherapy", "name": "Cognitive behavioral therapy for insomnia"},
+    {"type": "MedicalTherapy", "name": "Clinical hypnosis"}
+  ],
+  "toc": {
+    "why-hard": "Why it's hard",
+    "first-minutes": "The first few minutes",
+    "get-up-rule": "The 20-minute rule",
+    "calm-mind": "Breathing and self-hypnosis",
+    "checklist": "3 a.m. checklist",
+    "bedroom": "Bedroom setup",
+    "tools": "Helpful tools",
+    "when-to-talk": "When to see a clinician",
+    "takeaway": "Practical takeaway"
+  },
+  "tags": ["Menopause", "Hot flashes", "CBT-I", "Night waking"],
+  "related": [
+    {"href": "../how-it-works.html", "label": "How Dreamz works"},
+    {"href": "../dreamz-use-cases.html", "label": "Menopause & sleep"},
+    {"href": "../dreamz-faq.html", "label": "Dreamz FAQ"}
+  ]
+}
