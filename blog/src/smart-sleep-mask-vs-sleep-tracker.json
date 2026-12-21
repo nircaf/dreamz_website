@@ -1,0 +1,38 @@
+{
+  "slug": "smart-sleep-mask-vs-sleep-tracker",
+  "title": "Smart Sleep Mask vs Sleep Tracker: Which Helps? | Dreamz",
+  "h1": "Smart Sleep Mask vs Sleep Tracker:",
+  "h1_em": "Which Actually Helps You Sleep Better?",
+  "card_title": "Smart Sleep Mask vs Sleep Tracker",
+  "description": "Sleep trackers measure, smart masks aim to act. How accurate rings and watches are versus a sleep lab, whether tracking helps, and who each one suits.",
+  "card_excerpt": "Trackers measure sleep, smart masks aim to change it. What the accuracy studies say, the orthosomnia trap, and who each one suits.",
+  "category": "Guides & comparisons",
+  "published": "2026-12-21",
+  "breadcrumb_name": "Mask vs tracker",
+  "llms_title": "Smart sleep mask vs sleep tracker: which actually helps you sleep better?",
+  "llms_summary": "what consumer sleep trackers (Oura, Apple Watch, Fitbit, WHOOP) measure and how accurate they are against polysomnography, evidence on tracking and orthosomnia, types of smart sleep masks, and a comparison table",
+  "meta_topics": "Sleep trackers · Smart masks",
+  "keywords": "smart sleep mask vs sleep tracker, sleep tracker accuracy, Oura ring sleep accuracy, Apple Watch sleep tracking, Fitbit sleep stages, orthosomnia, smart sleep mask, wearable sleep technology, polysomnography",
+  "about": [
+    {"type": "Thing", "name": "Sleep tracker"},
+    {"type": "Thing", "name": "Sleep mask"},
+    {"type": "MedicalCondition", "name": "Insomnia"}
+  ],
+  "toc": {
+    "what-trackers-measure": "What trackers measure",
+    "accuracy": "Tracker accuracy",
+    "does-tracking-help": "Does tracking help?",
+    "smart-masks": "Smart masks",
+    "comparison": "Comparison table",
+    "who-suits": "Which to choose",
+    "safety": "Safety",
+    "takeaway": "Choosing what works"
+  },
+  "tags": ["Sleep trackers", "Sleep masks", "Wearables", "Comparisons"],
+  "related": [
+    {"href": "../what-is-dreamz.html", "label": "What is Dreamz?"},
+    {"href": "../how-it-works.html", "label": "How Dreamz works"},
+    {"href": "../dreamz-science.html", "label": "Science & Evidence"}
+  ],
+  "replaces_placeholder": "#post-12"
+}
