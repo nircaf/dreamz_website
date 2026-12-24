@@ -1,0 +1,22 @@
+{
+  "slug": "does-dreamz-read-brain-waves",
+  "title": "Does Dreamz Read Brain Waves? Sleep Mask Sensors Explained",
+  "h1": "Does Dreamz Read Brain Waves?",
+  "h1_em": "What the Mask Measures Today",
+  "card_title": "Does Dreamz Read Brain Waves?",
+  "description": "Dreamz measures heart rate, movement and skin temperature. Learn how the mask responds to night waking, what the app shows and where EEG fits in.",
+  "card_excerpt": "How can a mask respond when you stir without recording brain waves? Follow three signals from bedtime to the morning app summary.",
+  "category": "Neurotechnology",
+  "published": "2026-12-24",
+  "breadcrumb_name": "Dreamz sensors",
+  "llms_title": "Does Dreamz read brain waves?",
+  "llms_summary": "current heart rate, movement and skin temperature sensing, how stimulation differs from EEG, and how to interpret wake-up logs",
+  "keywords": "Dreamz sensors, sleep mask EEG, PPG, skin temperature, night waking",
+  "tags": ["EEG", "PPG", "Night waking"],
+  "toc": {"signals":"Three signals","loop":"How the mask responds","night":"A night waking example","morning":"Reading the app","evidence":"Evidence and limits","checklist":"Before you choose"},
+  "related": [
+    {"href":"../what-is-dreamz.html","label":"The Dreamz mask"},
+    {"href":"../the-loop.html","label":"How the loop works"},
+    {"href":"../dreamz-science.html","label":"Science and evidence"}
+  ]
+}
