@@ -59,6 +59,10 @@ Pillars: Menopause & sleep · Falling (back) asleep · Sleep science · Sleep ne
 - [ ] Closed-Loop vs Open-Loop Sleep Stimulation | Sleep neurotechnology | |
 - [ ] Reading the Research: What Sleep-Stimulation Studies Do and Don't Show | Sleep neurotechnology | |
 
+## Daily articles under review
+
+- [ ] How to Wash the Dreamz Sleep Mask After Night Sweats | how-to-wash-dreamz-sleep-mask | 2026-12-25
+
 ## Published
 
 - [x] Effective Alternatives to Cranial Electrotherapy Stimulation for Insomnia | alternatives-to-ces-for-insomnia | 2026-12-12
