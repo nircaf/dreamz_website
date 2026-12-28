@@ -1,0 +1,37 @@
+{
+  "slug": "digital-cbt-i-apps",
+  "title": "Digital CBT-I Apps 2026: Somryst, SleepioRx & More | Dreamz",
+  "h1": "Digital CBT-I Apps in 2026:",
+  "h1_em": "FDA-Cleared Programs and Alternatives Compared",
+  "card_title": "Digital CBT-I Apps in 2026",
+  "description": "Only two CBT-I apps are FDA-cleared: Somryst and SleepioRx. What the evidence shows, who makes them now, and the alternatives without a prescription.",
+  "card_excerpt": "Somryst and SleepioRx are the only FDA-cleared CBT-I apps. How they compare with VA apps, workbooks and in-person CBT-I, with the evidence.",
+  "category": "Guides & comparisons",
+  "published": "2026-12-28",
+  "breadcrumb_name": "Digital CBT-I apps",
+  "llms_title": "Digital CBT-I apps in 2026: FDA-cleared programs and alternatives compared",
+  "llms_summary": "what digital CBT-I is and how well it works, the two FDA-cleared prescription apps (Somryst K191716, SleepioRx K233577) and Somryst's move to Nox Health, VA apps, guided workbooks and in-person CBT-I, with a comparison table",
+  "meta_topics": "Insomnia · CBT-I · Digital therapeutics",
+  "keywords": "digital CBT-I, CBT-I app, Somryst, SleepioRx, Sleepio, prescription digital therapeutic, FDA-cleared insomnia app, CBT-i Coach, Insomnia Coach, cognitive behavioral therapy for insomnia",
+  "about": [
+    {"type": "MedicalCondition", "name": "Insomnia"},
+    {"type": "MedicalTherapy", "name": "Cognitive behavioral therapy for insomnia"},
+    {"type": "Thing", "name": "Prescription digital therapeutic"}
+  ],
+  "toc": {
+    "what-is-digital-cbt-i": "What digital CBT-I is",
+    "fda-cleared": "FDA-cleared apps",
+    "somryst": "Somryst",
+    "sleepio": "SleepioRx and Sleepio",
+    "alternatives": "Alternatives",
+    "comparison": "Comparison table",
+    "safety": "Safety",
+    "takeaway": "Choosing an option"
+  },
+  "tags": ["Insomnia", "CBT-I", "Digital therapeutics", "FDA"],
+  "related": [
+    {"href": "fda-cleared-sleep-neurostimulation-devices.html", "label": "FDA-cleared sleep devices"},
+    {"href": "alternatives-to-sleeping-pills-menopause.html", "label": "Alternatives to sleeping pills"},
+    {"href": "../dreamz-science.html", "label": "Science & Evidence"}
+  ]
+}

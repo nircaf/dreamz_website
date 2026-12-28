@@ -17,11 +17,6 @@ Pillars: Menopause & sleep · Falling (back) asleep · Sleep science · Sleep ne
 
 ## Queue
 
-- [ ] tDCS vs tACS vs CES for Sleep: How Gentle Brain Stimulation Methods Compare | Sleep neurotechnology | |
-- [ ] Closed-Loop Sleep Technology in 2026: How Adaptive Devices Respond to Your Body | Sleep neurotechnology | no claims beyond llms.txt | #post-15
-- [ ] Alternatives to Melatonin for Better Sleep: What the Evidence Supports | Falling (back) asleep | cite AASM 2017 |
-- [ ] Digital CBT-I Apps in 2026: FDA-Cleared Programs and Alternatives Compared | Guides & comparisons | verify FDA status of each app |
-- [ ] White Noise Machines vs Sleep Headphones vs Smart Masks: Choosing the Right Sleep Aid | Guides & comparisons | |
 - [ ] Racing Thoughts at Bedtime: Evidence-Based Techniques and Tools to Quiet Your Mind | Falling (back) asleep | | #post-2
 - [ ] Wearable Sleep Aids for Anxiety-Related Insomnia: Options, Evidence, and Safety | Sleep neurotechnology | no anxiety treatment claims for Dreamz |
 - [ ] Menopause and Sleep: The Complete Guide to Hot Flashes, Night Waking, and What Helps | Menopause & sleep | pillar page, 2,500+ words; later menopause posts link here |
@@ -50,6 +45,11 @@ Pillars: Menopause & sleep · Falling (back) asleep · Sleep science · Sleep ne
 
 ## Published
 
+- [x] tDCS vs tACS vs CES for Sleep: How Gentle Brain Stimulation Methods Compare | tdcs-vs-tacs-vs-ces-for-sleep | 2026-12-28
+- [x] Closed-Loop Sleep Technology in 2026: How Adaptive Devices Respond to Your Body | closed-loop-sleep-technology | 2026-12-28
+- [x] Alternatives to Melatonin for Better Sleep: What the Evidence Supports | alternatives-to-melatonin | 2026-12-28
+- [x] Digital CBT-I Apps in 2026: FDA-Cleared Programs and Alternatives Compared | digital-cbt-i-apps | 2026-12-28
+- [x] White Noise Machines vs Sleep Headphones vs Smart Masks: Choosing the Right Sleep Aid | white-noise-vs-sleep-headphones-vs-smart-masks | 2026-12-28
 - [x] Smart Sleep Mask vs Sleep Tracker: Which Actually Helps You Sleep Better? | smart-sleep-mask-vs-sleep-tracker | 2026-12-21
 - [x] Alternatives to Sleeping Pills for Menopause Insomnia: Evidence-Based Options Explained | alternatives-to-sleeping-pills-menopause | 2026-12-21
 - [x] Cooling Devices for Night Sweats in 2026: Bed Coolers, Wearables, and Cooling Pillows Reviewed | cooling-devices-for-night-sweats | 2026-12-21
