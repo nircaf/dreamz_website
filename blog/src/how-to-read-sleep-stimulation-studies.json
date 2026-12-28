@@ -1,0 +1,38 @@
+{
+  "slug": "how-to-read-sleep-stimulation-studies",
+  "title": "How to Read Sleep Stimulation Studies | Dreamz",
+  "h1": "Reading the Research:",
+  "h1_em": "What Sleep-Stimulation Studies Do and Don't Show",
+  "description": "Learn how to check which sleep device a study tested, interpret a comparison group and tell whether a result answers your question about night waking.",
+  "card_excerpt": "A worked example shows how a 20-minute change can become a five-minute difference, and what to check before buying a sleep device.",
+  "category": "Sleep neurotechnology",
+  "published": "2026-12-28",
+  "breadcrumb_name": "Reading sleep studies",
+  "llms_title": "How to read sleep stimulation studies",
+  "llms_summary": "matching a paper to a device, checking outcomes and comparison groups, and distinguishing Dreamz product claims from published research",
+  "keywords": "sleep stimulation studies, sleep device research, night waking, sham comparison",
+  "tags": [
+    "Sleep research",
+    "Night waking",
+    "Sleep technology"
+  ],
+  "meta_topics": "Sleep research",
+  "toc": {
+    "device": "Identify the device",
+    "outcome": "Choose the outcome",
+    "comparison": "Compare the groups",
+    "people": "Check who took part",
+    "dreamz": "Dreamz evidence",
+    "worksheet": "Reading checklist"
+  },
+  "related": [
+    {
+      "href": "../dreamz-research.html",
+      "label": "Research library"
+    },
+    {
+      "href": "../dreamz-science.html",
+      "label": "Science and evidence"
+    }
+  ]
+}
