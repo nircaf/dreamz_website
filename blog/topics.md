@@ -57,7 +57,11 @@ Pillars: Menopause & sleep · Falling (back) asleep · Sleep science · Sleep ne
 - [ ] Transcranial Stimulation for Sleep: tDCS, tACS, CES and taVNS Explained | Sleep neurotechnology | pillar |
 - [ ] tDCS vs tACS: What's the Difference? | Sleep neurotechnology | |
 - [ ] Closed-Loop vs Open-Loop Sleep Stimulation | Sleep neurotechnology | |
-- [ ] Reading the Research: What Sleep-Stimulation Studies Do and Don't Show | Sleep neurotechnology | |
+
+
+## Research guide under review
+
+- [ ] Reading the Research: What Sleep-Stimulation Studies Do and Don't Show | how-to-read-sleep-stimulation-studies | 2026-12-28
 
 ## Published
 
