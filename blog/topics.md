@@ -17,28 +17,12 @@ Pillars: Menopause & sleep · Falling (back) asleep · Sleep science · Sleep ne
 
 ## Queue
 
-- [ ] Nonhormonal Devices to Combat Menopause Insomnia: Exploring Cooling, CBT-I, and Neurostimulation Options Backed by Clinical Evidence | Menopause & sleep | user-given title; our core audience; link to ../dreamz-use-cases.html |
-- [ ] Neurostimulation Wearables for Sleep in 2026: Emerging Alternatives and Innovations | Sleep neurotechnology | user-given title; Dreamz is a natural entry, but list others fairly | #post-8
-- [ ] Top FDA-Cleared Sleep Neurostimulation Devices: Alternatives to Cranial Electrotherapy Stimulation for Insomnia | Sleep neurotechnology | user-given title; CLEARED DEVICES ONLY, verify each in the FDA 510(k)/De Novo database with its number; Dreamz is NOT FDA-cleared and must not be in the list; distinct from alternatives-to-ces-for-insomnia (that one is about treatments) |
-- [ ] Top Sleep Headphones and Earbuds Alternatives for 2026: Features, Comfort, and Sound Quality Reviewed | Guides & comparisons | user-given title; product roundup; Dreamz only as a "different approach" note, not as a headphone |
-- [ ] Best Sleep Masks for Side Sleepers in 2026: Comfort, Blackout, and Smart Features Compared | Guides & comparisons | | #post-13
-- [ ] Smart Sleep Mask vs Sleep Tracker: Which Actually Helps You Sleep Better? | Guides & comparisons | fair to trackers | #post-12
-- [ ] Alternatives to Sleeping Pills for Menopause Insomnia: Evidence-Based Options Explained | Menopause & sleep | |
-- [ ] Cooling Devices for Night Sweats in 2026: Bed Coolers, Wearables, and Cooling Pillows Reviewed | Menopause & sleep | verify product claims on maker sites |
-- [ ] How to Fall Back Asleep After a Hot Flash: Practical Techniques and Tools Backed by Research | Menopause & sleep | |
-- [ ] Why Do I Wake Up at 3 a.m. in Perimenopause? Causes and Evidence-Based Fixes | Menopause & sleep | |
-- [ ] tDCS vs tACS vs CES for Sleep: How Gentle Brain Stimulation Methods Compare | Sleep neurotechnology | |
-- [ ] Closed-Loop Sleep Technology in 2026: How Adaptive Devices Respond to Your Body | Sleep neurotechnology | no claims beyond llms.txt | #post-15
-- [ ] Alternatives to Melatonin for Better Sleep: What the Evidence Supports | Falling (back) asleep | cite AASM 2017 |
-- [ ] Digital CBT-I Apps in 2026: FDA-Cleared Programs and Alternatives Compared | Guides & comparisons | verify FDA status of each app |
-- [ ] White Noise Machines vs Sleep Headphones vs Smart Masks: Choosing the Right Sleep Aid | Guides & comparisons | |
 - [ ] Racing Thoughts at Bedtime: Evidence-Based Techniques and Tools to Quiet Your Mind | Falling (back) asleep | | #post-2
 - [ ] Wearable Sleep Aids for Anxiety-Related Insomnia: Options, Evidence, and Safety | Sleep neurotechnology | no anxiety treatment claims for Dreamz |
 - [ ] Menopause and Sleep: The Complete Guide to Hot Flashes, Night Waking, and What Helps | Menopause & sleep | pillar page, 2,500+ words; later menopause posts link here |
 - [ ] Is Brain Stimulation for Sleep Safe? Risks, Contraindications, and What the Research Shows | Sleep neurotechnology | | #post-9
 - [ ] Heart Rate Variability and Sleep: Can Wearables Help You Sleep Better? | Sleep science | ties to PPG sensing | #post-14
 - [ ] Night Sweats and Hot Flashes at Night: What's Happening in Your Body | Menopause & sleep | |
-- [ ] How to Fall Back Asleep After a Hot Flash: A Step-by-Step Routine | Menopause & sleep | |
 - [ ] What One Week of Poor Sleep Does to Your Brain | Sleep science | | #post-3
 - [ ] A Beginner's Guide to Sleep Stages: Light, Deep and REM Explained | Sleep science | pillar | #post-4
 - [ ] How to Build a Sleep Routine That Actually Works | Falling (back) asleep | | #post-5
@@ -59,11 +43,25 @@ Pillars: Menopause & sleep · Falling (back) asleep · Sleep science · Sleep ne
 - [ ] Closed-Loop vs Open-Loop Sleep Stimulation | Sleep neurotechnology | |
 - [ ] Reading the Research: What Sleep-Stimulation Studies Do and Don't Show | Sleep neurotechnology | |
 
-## Pre-order guide under review
-
-- [ ] How Much Does the Dreamz Sleep Mask Cost After the Deposit? | dreamz-sleep-mask-deposit-vs-full-payment | 2026-12-26
-
 ## Published
 
+- [x] How Much Does the Dreamz Sleep Mask Cost After the Deposit? | dreamz-sleep-mask-deposit-vs-full-payment | 2026-12-26
+- [x] How to Wash the Dreamz Sleep Mask After Night Sweats | how-to-wash-dreamz-sleep-mask | 2026-12-25
+- [x] Does Dreamz Read Brain Waves? What the Mask Measures Today | does-dreamz-read-brain-waves | 2026-12-24
+- [x] tDCS vs tACS vs CES for Sleep: How Gentle Brain Stimulation Methods Compare | tdcs-vs-tacs-vs-ces-for-sleep | 2026-12-28
+- [x] Closed-Loop Sleep Technology in 2026: How Adaptive Devices Respond to Your Body | closed-loop-sleep-technology | 2026-12-28
+- [x] Alternatives to Melatonin for Better Sleep: What the Evidence Supports | alternatives-to-melatonin | 2026-12-28
+- [x] Digital CBT-I Apps in 2026: FDA-Cleared Programs and Alternatives Compared | digital-cbt-i-apps | 2026-12-28
+- [x] White Noise Machines vs Sleep Headphones vs Smart Masks: Choosing the Right Sleep Aid | white-noise-vs-sleep-headphones-vs-smart-masks | 2026-12-28
+- [x] Smart Sleep Mask vs Sleep Tracker: Which Actually Helps You Sleep Better? | smart-sleep-mask-vs-sleep-tracker | 2026-12-21
+- [x] Alternatives to Sleeping Pills for Menopause Insomnia: Evidence-Based Options Explained | alternatives-to-sleeping-pills-menopause | 2026-12-21
+- [x] Cooling Devices for Night Sweats in 2026: Bed Coolers, Wearables, and Cooling Pillows Reviewed | cooling-devices-for-night-sweats | 2026-12-21
+- [x] How to Fall Back Asleep After a Hot Flash: Practical Techniques and Tools Backed by Research | fall-back-asleep-after-hot-flash | 2026-12-21
+- [x] Why Do I Wake Up at 3 a.m. in Perimenopause? Causes and Evidence-Based Fixes | why-wake-up-3am-perimenopause | 2026-12-21
+- [x] Nonhormonal Devices to Combat Menopause Insomnia: Exploring Cooling, CBT-I, and Neurostimulation Options Backed by Clinical Evidence | nonhormonal-devices-menopause-insomnia | 2026-12-15
+- [x] Neurostimulation Wearables for Sleep in 2026: Emerging Alternatives and Innovations | neurostimulation-wearables-for-sleep | 2026-12-15
+- [x] Top FDA-Cleared Sleep Neurostimulation Devices: Alternatives to Cranial Electrotherapy Stimulation for Insomnia | fda-cleared-sleep-neurostimulation-devices | 2026-12-15
+- [x] Top Sleep Headphones and Earbuds Alternatives for 2026: Features, Comfort, and Sound Quality Reviewed | best-sleep-headphones-earbuds | 2026-12-15
+- [x] Best Sleep Masks for Side Sleepers in 2026: Comfort, Blackout, and Smart Features Compared | best-sleep-masks-for-side-sleepers | 2026-12-15
 - [x] Effective Alternatives to Cranial Electrotherapy Stimulation for Insomnia | alternatives-to-ces-for-insomnia | 2026-12-12
 - [x] Why Deep Sleep Is the Most Important Stage (legacy page dreamz-post.html) | — | 2025-02-18

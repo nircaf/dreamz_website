@@ -1,0 +1,39 @@
+{
+  "slug": "why-wake-up-3am-perimenopause",
+  "title": "Why Do I Wake Up at 3 a.m. in Perimenopause? | Dreamz",
+  "h1": "Why Do I Wake Up at 3 a.m. in Perimenopause?",
+  "h1_em": "Causes and Evidence-Based Fixes",
+  "card_title": "Why Do I Wake Up at 3 a.m. in Perimenopause?",
+  "description": "Hot flashes, shifting hormones, lighter late-night sleep, apnea, alcohol: why perimenopause wakes you at 3 a.m., and the evidence-based fixes that help.",
+  "card_excerpt": "Why perimenopause wakes you in the small hours, from hot flashes and hormones to apnea and alcohol, and which fixes have real evidence behind them.",
+  "category": "Menopause & sleep",
+  "published": "2026-12-21",
+  "breadcrumb_name": "Waking at 3 a.m.",
+  "llms_title": "Why do I wake up at 3 a.m. in perimenopause? Causes and evidence-based fixes",
+  "llms_summary": "the causes of middle-of-the-night waking in perimenopause (hot flashes, hormone changes, lighter late-night sleep, mood, sleep apnea, restless legs, alcohol, nocturia) with research, a cause-by-cause table, fixes and when to see a doctor",
+  "meta_topics": "Menopause · Insomnia",
+  "keywords": "waking up at 3am perimenopause, perimenopause insomnia, night waking menopause, hot flashes sleep, night sweats, sleep apnea menopause, CBT-I menopause, early morning awakening",
+  "about": [
+    {"type": "MedicalCondition", "name": "Perimenopause"},
+    {"type": "MedicalCondition", "name": "Insomnia"},
+    {"type": "MedicalSignOrSymptom", "name": "Hot flashes"},
+    {"type": "MedicalTherapy", "name": "Cognitive behavioral therapy for insomnia"}
+  ],
+  "toc": {
+    "how-common": "How common it is",
+    "why-3am": "Why the second half of the night",
+    "hot-flashes": "Hot flashes",
+    "hormones": "Hormone changes",
+    "racing-mind": "Mood and a racing mind",
+    "other-causes": "Apnea, legs, alcohol, bladder",
+    "causes-table": "Causes at a glance",
+    "fixes": "What helps",
+    "see-a-doctor": "When to see a doctor"
+  },
+  "tags": ["Menopause", "Perimenopause", "Insomnia", "Hot flashes"],
+  "related": [
+    {"href": "../dreamz-use-cases.html", "label": "Menopause & sleep"},
+    {"href": "../how-it-works.html", "label": "How Dreamz works"},
+    {"href": "../dreamz-science.html", "label": "Science & Evidence"}
+  ]
+}
