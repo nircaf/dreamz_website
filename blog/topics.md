@@ -43,6 +43,10 @@ Pillars: Menopause & sleep · Falling (back) asleep · Sleep science · Sleep ne
 - [ ] Closed-Loop vs Open-Loop Sleep Stimulation | Sleep neurotechnology | |
 - [ ] Reading the Research: What Sleep-Stimulation Studies Do and Don't Show | Sleep neurotechnology | |
 
+## Diary guide under review
+
+- [ ] How Do I Track Night Sweats and Wake-Ups? A Seven-Night Sleep Diary | night-sweats-sleep-diary | 2026-12-29
+
 ## Published
 
 - [x] How Do I Get My Dreamz Sleep Data Before Deleting My Account? | request-dreamz-sleep-data-before-account-deletion | 2026-12-27
