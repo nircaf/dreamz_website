@@ -45,6 +45,7 @@ Pillars: Menopause & sleep · Falling (back) asleep · Sleep science · Sleep ne
 
 ## Published
 
+- [x] How Do I Get My Dreamz Sleep Data Before Deleting My Account? | request-dreamz-sleep-data-before-account-deletion | 2026-12-27
 - [x] How Much Does the Dreamz Sleep Mask Cost After the Deposit? | dreamz-sleep-mask-deposit-vs-full-payment | 2026-12-26
 - [x] How to Wash the Dreamz Sleep Mask After Night Sweats | how-to-wash-dreamz-sleep-mask | 2026-12-25
 - [x] Does Dreamz Read Brain Waves? What the Mask Measures Today | does-dreamz-read-brain-waves | 2026-12-24

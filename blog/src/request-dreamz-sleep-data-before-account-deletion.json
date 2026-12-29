@@ -1,0 +1,38 @@
+{
+  "slug": "request-dreamz-sleep-data-before-account-deletion",
+  "title": "How to Request Your Dreamz Sleep Data Before Deletion",
+  "h1": "How Do I Get My Dreamz Sleep Data",
+  "h1_em": "Before Deleting My Account?",
+  "description": "Request a copy of your Dreamz sleep data, ask for CSV or JSON, check the dates in your file and find the separate steps for HypnoDreamz account deletion.",
+  "card_excerpt": "A copyable email, a checklist for checking your file and the separate steps to delete a HypnoDreamz account.",
+  "category": "Guides",
+  "published": "2026-12-27",
+  "breadcrumb_name": "Request your sleep data",
+  "llms_title": "How to request Dreamz sleep data before account deletion",
+  "llms_summary": "where to request a copy, CSV and JSON options, file checks and separate HypnoDreamz deletion steps",
+  "keywords": "Dreamz sleep data export, HypnoDreamz account deletion, sleep history CSV, data portability",
+  "tags": [
+    "Sleep data",
+    "Privacy",
+    "Sleep technology"
+  ],
+  "meta_topics": "Sleep data and privacy",
+  "toc": {
+    "copy": "Where to start",
+    "email": "Sample request",
+    "format": "CSV or JSON",
+    "timing": "Response times",
+    "check": "Check your file",
+    "delete": "Account deletion"
+  },
+  "related": [
+    {
+      "href": "../privacy.html",
+      "label": "Privacy policy"
+    },
+    {
+      "href": "../term/account-deletion.html",
+      "label": "Account deletion"
+    }
+  ]
+}
