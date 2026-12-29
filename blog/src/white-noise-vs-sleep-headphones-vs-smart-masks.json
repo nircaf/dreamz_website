@@ -1,0 +1,61 @@
+{
+  "slug": "white-noise-vs-sleep-headphones-vs-smart-masks",
+  "title": "White Noise vs Sleep Headphones vs Smart Masks | Dreamz",
+  "h1": "White Noise Machines vs Sleep Headphones vs Smart Masks:",
+  "h1_em": "Choosing the Right Sleep Aid",
+  "card_title": "White Noise vs Sleep Headphones vs Smart Masks",
+  "description": "Noise, light, a racing mind or hot flashes? How white noise machines, sleep headphones, blackout masks and smart masks compare by need, with the evidence.",
+  "card_excerpt": "Noise, light, a racing mind or hot flashes? How sound machines, sleep headphones and smart masks compare by need, and what the research says.",
+  "category": "Guides & comparisons",
+  "published": "2026-12-28",
+  "breadcrumb_name": "Choosing a sleep aid",
+  "llms_title": "White noise machines vs sleep headphones vs smart masks: choosing the right sleep aid",
+  "llms_summary": "a decision guide by need (noise and snoring, light, racing mind, night waking, hot flashes) comparing sound machines, earplugs, sleep earbuds and headbands, blackout masks and smart masks (sound, heated, vibration, stimulation), with research on white and pink noise, music, light, safe listening and a category comparison table",
+  "meta_topics": "Sleep aids · Noise · Light",
+  "keywords": "white noise machine, pink noise sleep, sleep headphones, sleep earbuds, blackout sleep mask, smart sleep mask, heated eye mask, earplugs, sleep aid comparison, hot flashes sleep",
+  "about": [
+    {
+      "type": "Thing",
+      "name": "White noise machine"
+    },
+    {
+      "type": "Thing",
+      "name": "Sleep mask"
+    },
+    {
+      "type": "MedicalCondition",
+      "name": "Insomnia"
+    }
+  ],
+  "toc": {
+    "by-need": "Match the aid to the problem",
+    "sound-machines": "White noise machines",
+    "sleep-headphones": "Sleep headphones",
+    "blackout-masks": "Blackout masks",
+    "smart-masks": "Smart masks",
+    "night-waking": "Night waking and hot flashes",
+    "comparison": "Comparison table",
+    "safety": "Safety",
+    "takeaway": "Choosing what works"
+  },
+  "tags": [
+    "Sleep aids",
+    "White noise",
+    "Sleep masks",
+    "Sleep headphones"
+  ],
+  "related": [
+    {
+      "href": "../what-is-dreamz.html",
+      "label": "What is Dreamz?"
+    },
+    {
+      "href": "../how-it-works.html",
+      "label": "How Dreamz works"
+    },
+    {
+      "href": "../dreamz-faq.html",
+      "label": "Dreamz FAQ"
+    }
+  ]
+}

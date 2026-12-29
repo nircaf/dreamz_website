@@ -1,0 +1,39 @@
+{
+  "slug": "nonhormonal-devices-menopause-insomnia",
+  "title": "Nonhormonal Devices for Menopause Insomnia | Dreamz",
+  "h1": "Nonhormonal Devices to Combat Menopause Insomnia:",
+  "h1_em": "Exploring Cooling, CBT-I, and Neurostimulation Options Backed by Clinical Evidence",
+  "card_title": "Nonhormonal Devices to Combat Menopause Insomnia",
+  "description": "Hot flashes wrecking your sleep? What the evidence says about CBT-I, clinical hypnosis, cooling pads and wearables, and neurostimulation for menopause insomnia.",
+  "card_excerpt": "Hot flashes wrecking your sleep? How CBT-I, hypnosis, cooling devices and neurostimulation compare for menopause insomnia, evidence first.",
+  "category": "Menopause & sleep",
+  "published": "2026-12-15",
+  "breadcrumb_name": "Nonhormonal menopause sleep",
+  "llms_title": "Nonhormonal devices and therapies for menopause insomnia",
+  "llms_summary": "what the evidence says about CBT-I, CBT and clinical hypnosis, cooling devices and neurostimulation for hot-flash-related sleep problems, with a comparison table",
+  "meta_topics": "Menopause · Insomnia",
+  "keywords": "menopause insomnia, nonhormonal treatment, hot flashes, night sweats, CBT-I, clinical hypnosis, cooling mattress pad, cooling wearable, tDCS, tACS, CES, perimenopause sleep",
+  "about": [
+    {"type": "MedicalCondition", "name": "Insomnia"},
+    {"type": "MedicalCondition", "name": "Menopausal vasomotor symptoms"},
+    {"type": "MedicalTherapy", "name": "Cognitive behavioral therapy for insomnia"},
+    {"type": "Thing", "name": "Cooling devices"}
+  ],
+  "toc": {
+    "why-nonhormonal": "Why nonhormonal?",
+    "cbt-i": "CBT-I",
+    "cbt-hypnosis": "CBT and hypnosis",
+    "cooling": "Cooling devices",
+    "neurostimulation": "Neurostimulation",
+    "medications": "Nonhormonal medication",
+    "comparison": "Comparison table",
+    "safety": "Safety",
+    "takeaway": "Choosing what works"
+  },
+  "tags": ["Menopause", "Insomnia", "CBT-I", "Cooling", "Neurostimulation"],
+  "related": [
+    {"href": "../dreamz-use-cases.html", "label": "Menopause & sleep"},
+    {"href": "alternatives-to-ces-for-insomnia.html", "label": "Alternatives to CES"},
+    {"href": "../dreamz-science.html", "label": "Science & Evidence"}
+  ]
+}

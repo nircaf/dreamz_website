@@ -1,0 +1,38 @@
+{
+  "slug": "cooling-devices-for-night-sweats",
+  "title": "Cooling Devices for Night Sweats (2026) | Dreamz",
+  "h1": "Cooling Devices for Night Sweats in 2026:",
+  "h1_em": "Bed Coolers, Wearables, and Cooling Pillows Reviewed",
+  "card_title": "Cooling Devices for Night Sweats in 2026",
+  "description": "Bed coolers, cooling pads and pillows, and wearables for night sweats, compared by makers' specs and prices, with what research says about cooling.",
+  "card_excerpt": "Water and air bed coolers, cooling pads, pillows and wristbands for night sweats, compared by makers' specs, with an honest look at the evidence.",
+  "category": "Menopause & sleep",
+  "published": "2026-12-21",
+  "breadcrumb_name": "Cooling for night sweats",
+  "llms_title": "Cooling devices for night sweats in 2026",
+  "llms_summary": "a buyer's guide to water and air bed coolers (Chilipad, Eight Sleep Pod 6, BedJet), cooling pads and pillows, cooling wristbands (Embr Wave 2) and room basics, with makers' specs and prices, the pilot research, and when to see a clinician",
+  "meta_topics": "Night sweats · Menopause",
+  "keywords": "cooling devices for night sweats, bed cooling system, cooling mattress pad, cooling pillow, Chilipad, Eight Sleep Pod, BedJet, Embr Wave, menopause night sweats, hot flashes sleep",
+  "about": [
+    {"type": "MedicalSignOrSymptom", "name": "Night sweats"},
+    {"type": "MedicalCondition", "name": "Menopause"},
+    {"type": "Thing", "name": "Bed cooling system"}
+  ],
+  "toc": {
+    "why-heat": "Why heat disrupts sleep",
+    "evidence": "What research says",
+    "bedroom-basics": "Fans and room temperature",
+    "bed-cooling": "Water and air bed coolers",
+    "toppers-pillows": "Cooling pads and pillows",
+    "wearables": "Cooling wearables",
+    "comparison": "Comparison table",
+    "safety": "When to see a doctor",
+    "takeaway": "Choosing what works"
+  },
+  "tags": ["Night sweats", "Menopause", "Cooling", "Comparisons"],
+  "related": [
+    {"href": "nonhormonal-devices-menopause-insomnia.html", "label": "Nonhormonal options for menopause insomnia"},
+    {"href": "../dreamz-use-cases.html", "label": "Menopause & sleep"},
+    {"href": "../what-is-dreamz.html", "label": "What is Dreamz?"}
+  ]
+}
