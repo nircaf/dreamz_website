@@ -45,6 +45,7 @@ Pillars: Menopause & sleep · Falling (back) asleep · Sleep science · Sleep ne
 
 ## Published
 
+- [x] Does Dreamz Read Brain Waves? What the Mask Measures Today | does-dreamz-read-brain-waves | 2026-12-24
 - [x] tDCS vs tACS vs CES for Sleep: How Gentle Brain Stimulation Methods Compare | tdcs-vs-tacs-vs-ces-for-sleep | 2026-12-28
 - [x] Closed-Loop Sleep Technology in 2026: How Adaptive Devices Respond to Your Body | closed-loop-sleep-technology | 2026-12-28
 - [x] Alternatives to Melatonin for Better Sleep: What the Evidence Supports | alternatives-to-melatonin | 2026-12-28

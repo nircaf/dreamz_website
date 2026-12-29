@@ -53,6 +53,7 @@
 - [Alternatives to melatonin for better sleep: what the evidence supports](https://dreamz.rest/blog/alternatives-to-melatonin.html): why the AASM suggests against melatonin for chronic insomnia, label-accuracy studies of melatonin supplements, and the evidence for CBT-I, light timing, relaxation, magnesium, valerian, chamomile and sleep devices, with a comparison table
 - [Digital CBT-I apps in 2026: FDA-cleared programs and alternatives compared](https://dreamz.rest/blog/digital-cbt-i-apps.html): what digital CBT-I is and how well it works, the two FDA-cleared prescription apps (Somryst K191716, SleepioRx K233577) and Somryst's move to Nox Health, VA apps, guided workbooks and in-person CBT-I, with a comparison table
 - [White noise machines vs sleep headphones vs smart masks: choosing the right sleep aid](https://dreamz.rest/blog/white-noise-vs-sleep-headphones-vs-smart-masks.html): a decision guide by need (noise and snoring, light, racing mind, night waking, hot flashes) comparing sound machines, earplugs, sleep earbuds and headbands, blackout masks and smart masks (sound, heated, vibration, stimulation), with research on white and pink noise, music, light, safe listening and a category comparison table
+- [Does Dreamz read brain waves?](https://dreamz.rest/blog/does-dreamz-read-brain-waves.html): current heart rate, movement and skin temperature sensing, how stimulation differs from EEG, and how to interpret wake-up logs
 
 ## Policies
 
