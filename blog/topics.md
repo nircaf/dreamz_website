@@ -17,11 +17,6 @@ Pillars: Menopause & sleep · Falling (back) asleep · Sleep science · Sleep ne
 
 ## Queue
 
-- [ ] Nonhormonal Devices to Combat Menopause Insomnia: Exploring Cooling, CBT-I, and Neurostimulation Options Backed by Clinical Evidence | Menopause & sleep | user-given title; our core audience; link to ../dreamz-use-cases.html |
-- [ ] Neurostimulation Wearables for Sleep in 2026: Emerging Alternatives and Innovations | Sleep neurotechnology | user-given title; Dreamz is a natural entry, but list others fairly | #post-8
-- [ ] Top FDA-Cleared Sleep Neurostimulation Devices: Alternatives to Cranial Electrotherapy Stimulation for Insomnia | Sleep neurotechnology | user-given title; CLEARED DEVICES ONLY, verify each in the FDA 510(k)/De Novo database with its number; Dreamz is NOT FDA-cleared and must not be in the list; distinct from alternatives-to-ces-for-insomnia (that one is about treatments) |
-- [ ] Top Sleep Headphones and Earbuds Alternatives for 2026: Features, Comfort, and Sound Quality Reviewed | Guides & comparisons | user-given title; product roundup; Dreamz only as a "different approach" note, not as a headphone |
-- [ ] Best Sleep Masks for Side Sleepers in 2026: Comfort, Blackout, and Smart Features Compared | Guides & comparisons | | #post-13
 - [ ] Smart Sleep Mask vs Sleep Tracker: Which Actually Helps You Sleep Better? | Guides & comparisons | fair to trackers | #post-12
 - [ ] Alternatives to Sleeping Pills for Menopause Insomnia: Evidence-Based Options Explained | Menopause & sleep | |
 - [ ] Cooling Devices for Night Sweats in 2026: Bed Coolers, Wearables, and Cooling Pillows Reviewed | Menopause & sleep | verify product claims on maker sites |
@@ -61,5 +56,10 @@ Pillars: Menopause & sleep · Falling (back) asleep · Sleep science · Sleep ne
 
 ## Published
 
+- [x] Nonhormonal Devices to Combat Menopause Insomnia: Exploring Cooling, CBT-I, and Neurostimulation Options Backed by Clinical Evidence | nonhormonal-devices-menopause-insomnia | 2026-12-15
+- [x] Neurostimulation Wearables for Sleep in 2026: Emerging Alternatives and Innovations | neurostimulation-wearables-for-sleep | 2026-12-15
+- [x] Top FDA-Cleared Sleep Neurostimulation Devices: Alternatives to Cranial Electrotherapy Stimulation for Insomnia | fda-cleared-sleep-neurostimulation-devices | 2026-12-15
+- [x] Top Sleep Headphones and Earbuds Alternatives for 2026: Features, Comfort, and Sound Quality Reviewed | best-sleep-headphones-earbuds | 2026-12-15
+- [x] Best Sleep Masks for Side Sleepers in 2026: Comfort, Blackout, and Smart Features Compared | best-sleep-masks-for-side-sleepers | 2026-12-15
 - [x] Effective Alternatives to Cranial Electrotherapy Stimulation for Insomnia | alternatives-to-ces-for-insomnia | 2026-12-12
 - [x] Why Deep Sleep Is the Most Important Stage (legacy page dreamz-post.html) | — | 2025-02-18
