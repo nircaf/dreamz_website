@@ -1,0 +1,38 @@
+{
+  "slug": "alternatives-to-melatonin",
+  "title": "Alternatives to Melatonin for Sleep: Evidence | Dreamz",
+  "h1": "Alternatives to Melatonin for Better Sleep:",
+  "h1_em": "What the Evidence Supports",
+  "card_title": "Alternatives to Melatonin for Better Sleep",
+  "description": "Sleep guidelines suggest against melatonin for chronic insomnia. What the evidence says about CBT-I, light timing, relaxation, magnesium, valerian and devices.",
+  "card_excerpt": "Guidelines suggest against melatonin for chronic insomnia. How CBT-I, light timing, relaxation, supplements and devices compare on evidence.",
+  "category": "Falling (back) asleep",
+  "published": "2026-12-28",
+  "breadcrumb_name": "Alternatives to melatonin",
+  "llms_title": "Alternatives to melatonin for better sleep: what the evidence supports",
+  "llms_summary": "why the AASM suggests against melatonin for chronic insomnia, label-accuracy studies of melatonin supplements, and the evidence for CBT-I, light timing, relaxation, magnesium, valerian, chamomile and sleep devices, with a comparison table",
+  "meta_topics": "Insomnia · Supplements",
+  "keywords": "alternatives to melatonin, melatonin for insomnia, melatonin label accuracy, CBT-I, morning light, light therapy, magnesium for sleep, valerian, chamomile, natural sleep aids",
+  "about": [
+    {"type": "MedicalCondition", "name": "Insomnia"},
+    {"type": "Thing", "name": "Melatonin"},
+    {"type": "MedicalTherapy", "name": "Cognitive behavioral therapy for insomnia"},
+    {"type": "MedicalTherapy", "name": "Light therapy"}
+  ],
+  "toc": {
+    "melatonin-limits": "Melatonin and its limits",
+    "cbt-i": "CBT-I",
+    "light-timing": "Light timing",
+    "relaxation-hygiene": "Relaxation and sleep hygiene",
+    "supplements": "Magnesium, valerian, chamomile",
+    "devices": "Devices and comparison",
+    "safety": "When to see a clinician",
+    "takeaway": "Choosing what works"
+  },
+  "tags": ["Insomnia", "Melatonin", "CBT-I", "Supplements"],
+  "related": [
+    {"href": "../dreamz-research.html", "label": "Research"},
+    {"href": "../dreamz-science.html", "label": "Science & Evidence"},
+    {"href": "../what-is-dreamz.html", "label": "What is Dreamz?"}
+  ]
+}

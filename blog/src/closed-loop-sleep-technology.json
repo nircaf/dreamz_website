@@ -1,0 +1,41 @@
+{
+  "slug": "closed-loop-sleep-technology",
+  "title": "Closed-Loop Sleep Technology in 2026 | Dreamz",
+  "h1": "Closed-Loop Sleep Technology in 2026:",
+  "h1_em": "How Adaptive Devices Respond to Your Body",
+  "card_title": "Closed-Loop Sleep Technology in 2026",
+  "description": "How closed-loop sleep tech senses, decides and responds: timed sound, closed-loop tACS, adaptive beds and smart alarms, and what the research really shows.",
+  "card_excerpt": "Sense, decide, respond: how adaptive sleep devices work, from timed sounds to smart beds and alarms, and what the evidence does and doesn't show.",
+  "category": "Sleep neurotechnology",
+  "published": "2026-12-28",
+  "breadcrumb_name": "Closed-loop sleep tech",
+  "llms_title": "Closed-loop sleep technology in 2026: how adaptive devices respond to your body",
+  "llms_summary": "open-loop vs closed-loop sleep devices (sense, decide, respond), closed-loop acoustic and electrical stimulation research, temperature-responsive beds, sleep-stage-timed alarms, mixed results in older adults, and a comparison table",
+  "meta_topics": "Sleep neurotechnology · Closed-loop stimulation",
+  "keywords": "closed-loop sleep technology, closed-loop acoustic stimulation, slow oscillations, closed-loop tACS, adaptive sleep devices, smart alarm, sleep inertia, temperature-regulating bed, open-loop vs closed-loop",
+  "about": [
+    {"type": "Thing", "name": "Closed-loop neurostimulation"},
+    {"type": "MedicalTherapy", "name": "Closed-loop acoustic stimulation"},
+    {"type": "MedicalTherapy", "name": "Transcranial alternating current stimulation"}
+  ],
+  "toc": {
+    "what-is-closed-loop": "What closed-loop means",
+    "timing": "Why timing matters",
+    "acoustic": "Acoustic stimulation",
+    "electrical": "Closed-loop tACS",
+    "temperature": "Temperature-responsive beds",
+    "smart-alarms": "Sleep-stage alarms",
+    "evidence": "What the evidence shows",
+    "dreamz": "Where Dreamz fits",
+    "comparison": "Comparison table",
+    "safety": "Safety",
+    "takeaway": "Choosing what works"
+  },
+  "tags": ["Closed-loop", "Neurostimulation", "Sleep technology", "Deep sleep"],
+  "related": [
+    {"href": "../the-loop.html", "label": "The loop"},
+    {"href": "../dreamz-science.html", "label": "Science & Evidence"},
+    {"href": "../dreamz-research.html", "label": "Research"}
+  ],
+  "replaces_placeholder": "#post-15"
+}
