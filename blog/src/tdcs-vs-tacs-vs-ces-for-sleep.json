@@ -1,0 +1,38 @@
+{
+  "slug": "tdcs-vs-tacs-vs-ces-for-sleep",
+  "title": "tDCS vs tACS vs CES for Sleep: How They Compare | Dreamz",
+  "h1": "tDCS vs tACS vs CES for Sleep:",
+  "h1_em": "How Gentle Brain Stimulation Methods Compare",
+  "card_title": "tDCS vs tACS vs CES for Sleep",
+  "description": "How tDCS, tACS and CES differ for sleep: the type of current, typical setups, what the sleep research shows, FDA status and safety, with a comparison table.",
+  "card_excerpt": "Direct current, alternating current or ear clips? How three gentle brain stimulation methods differ, what the sleep research shows, and FDA status.",
+  "category": "Sleep neurotechnology",
+  "published": "2026-12-28",
+  "breadcrumb_name": "tDCS vs tACS vs CES",
+  "llms_title": "tDCS vs tACS vs CES for sleep: how gentle brain stimulation methods compare",
+  "llms_summary": "how tDCS, tACS and CES differ (type of current, typical setups), the sleep research on slow-oscillation tDCS, tACS insomnia trials and CES reviews, FDA status including the 2019 CES order, safety, and a comparison table",
+  "meta_topics": "Insomnia · Neurostimulation",
+  "keywords": "tDCS vs tACS, tDCS vs CES, tACS for sleep, tDCS for sleep, cranial electrotherapy stimulation, CES, slow oscillation stimulation, tACS insomnia, brain stimulation for sleep, FDA",
+  "about": [
+    {"type": "MedicalCondition", "name": "Insomnia"},
+    {"type": "MedicalTherapy", "name": "Transcranial direct current stimulation"},
+    {"type": "MedicalTherapy", "name": "Transcranial alternating current stimulation"},
+    {"type": "MedicalTherapy", "name": "Cranial electrotherapy stimulation"}
+  ],
+  "toc": {
+    "differences": "How they differ",
+    "ces": "CES",
+    "tdcs": "tDCS",
+    "tacs": "tACS",
+    "regulation": "FDA status",
+    "comparison": "Comparison table",
+    "safety": "Safety",
+    "takeaway": "Choosing what works"
+  },
+  "tags": ["Neurostimulation", "tDCS", "tACS", "CES", "Insomnia"],
+  "related": [
+    {"href": "neurostimulation-wearables-for-sleep.html", "label": "Neurostimulation wearables"},
+    {"href": "fda-cleared-sleep-neurostimulation-devices.html", "label": "FDA-cleared sleep devices"},
+    {"href": "../dreamz-science.html", "label": "Science & Evidence"}
+  ]
+}
