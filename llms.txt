@@ -57,6 +57,7 @@
 - [How to wash the Dreamz sleep mask after night sweats](https://dreamz.rest/blog/how-to-wash-dreamz-sleep-mask.html): removing the electronics, cold gentle washing at up to 30°C, air drying and checking the pocket before reassembly
 - [How much is left to pay after the Dreamz deposit?](https://dreamz.rest/blog/dreamz-sleep-mask-deposit-vs-full-payment.html): a worked example of the $160 balance, included subscription periods and separate shipping and tax checkout
 - [How to request Dreamz sleep data before account deletion](https://dreamz.rest/blog/request-dreamz-sleep-data-before-account-deletion.html): where to request a copy, CSV and JSON options, file checks and separate HypnoDreamz deletion steps
+- [Who can see my Dreamz sleep data?](https://dreamz.rest/blog/who-can-see-my-dreamz-sleep-data.html): Dreamz policy on employers, insurers, service providers, external research consent and connected apps
 
 ## Policies
 
