@@ -43,6 +43,10 @@ Pillars: Menopause & sleep · Falling (back) asleep · Sleep science · Sleep ne
 - [ ] Closed-Loop vs Open-Loop Sleep Stimulation | Sleep neurotechnology | |
 - [ ] Reading the Research: What Sleep-Stimulation Studies Do and Don't Show | Sleep neurotechnology | |
 
+## Fit guide under review
+
+- [ ] Why Does My Sleep Mask Let Light In? How to Find the Gap | sleep-mask-light-leaks | 2026-12-31
+
 ## Published
 
 - [x] How Do I Get My Dreamz Sleep Data Before Deleting My Account? | request-dreamz-sleep-data-before-account-deletion | 2026-12-27
