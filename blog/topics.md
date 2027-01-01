@@ -43,6 +43,10 @@ Pillars: Menopause & sleep · Falling (back) asleep · Sleep science · Sleep ne
 - [ ] Closed-Loop vs Open-Loop Sleep Stimulation | Sleep neurotechnology | |
 - [ ] Reading the Research: What Sleep-Stimulation Studies Do and Don't Show | Sleep neurotechnology | |
 
+## Sleep duration guide under review
+
+- [ ] Eight Hours in Bed, Seven Hours Asleep? | time-in-bed-vs-time-asleep | 2027-01-01
+
 ## Published
 
 - [x] How Do I Get My Dreamz Sleep Data Before Deleting My Account? | request-dreamz-sleep-data-before-account-deletion | 2026-12-27
