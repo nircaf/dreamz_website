@@ -1,0 +1,85 @@
+<p><strong>Eight hours in bed can add up to seven hours asleep if you spend an hour awake across the night.</strong> Subtract the minutes before you first fall asleep, the minutes awake between stretches of sleep and the time between your final awakening and getting up. Count each minute once.</p>
+<p>Think about a night when you got into bed at 10:30 p.m. and got up at 6:30 a.m. You remember waking once around three, but you certainly don’t remember lying awake for an hour. Where could the rest of the time have gone? Try the calculator with the sample night, then change the numbers to match yours.</p>
+
+<div class="key-takeaways"><span class="key-takeaways-label">Key takeaways</span><ul>
+<li>Time in bed includes the parts of the night you spend awake. <a href="#timeline">Follow an example from bedtime to morning.</a></li>
+<li>Sleep onset latency measures the time from lights out to sleep. If you read in bed first, count that reading time separately. <a href="#ref-1">[1]</a></li>
+<li>A wake-up count alone leaves out the length of each interruption. <a href="#waking">Compare two nights with the same count.</a></li>
+</ul></div>
+
+<h2 id="calculator">How much time did I spend asleep?</h2>
+<p><strong>Enter the length of your whole night and three estimates of time awake.</strong> Use elapsed time from getting into bed to getting up for the day. Include any trips out of bed during the night in the middle box for awake time. The starting numbers are fictional.</p>
+<form id="sleep-minutes" oninput="this.querySelector('output').textContent=''" style="border:1px solid currentColor;border-radius:14px;padding:1.2em;margin:1em 0" onsubmit="event.preventDefault();const v=Array.from(this.querySelectorAll('input'),i=>i.valueAsNumber);const total=60*v[0]+v[1];const awake=v[2]+v[3]+v[4];const sleep=total-awake;this.querySelector('output').textContent=total===0||total>1440?'Enter a night longer than zero and up to 24 hours.':sleep&lt;0?'Awake time exceeds the night. Check for overlapping minutes.':'Estimated sleep: '+Math.floor(sleep/60)+' h '+sleep%60+' min. Awake: '+awake+' min.'">
+<p><strong>From getting into bed to getting up</strong></p>
+<label>Hours <input type="number" min="0" max="24" required value="8" style="font:inherit;width:4em"></label>
+<label>Minutes <input type="number" min="0" max="59" required value="0" style="font:inherit;width:4em"></label>
+<p><strong>Awake time in minutes</strong></p>
+<label style="display:block">Before first sleep <input type="number" min="0" max="1440" required value="25" style="font:inherit;width:5em"></label>
+<label style="display:block">During the night <input type="number" min="0" max="1440" required value="20" style="font:inherit;width:5em"></label>
+<label style="display:block">After final waking <input type="number" min="0" max="1440" required value="15" style="font:inherit;width:5em"></label>
+<button type="submit" style="font:inherit;background:#552aba;color:white;border:0;border-radius:8px;padding:.5em 1em;cursor:pointer;margin:1em 0">Calculate sleep time</button>
+<output aria-live="polite" style="display:block;font-weight:bold"></output>
+<noscript>Use the subtraction example below to calculate your total by hand.</noscript>
+</form>
+<p>This is an arithmetic estimate. It can’t tell when you fell asleep or fill in periods you don’t remember. If you’re unsure about a long wake-up, run the calculation twice using your shortest and longest reasonable estimates. You’ll get a range you can explain.</p>
+
+<h2 id="timeline">Where did the missing hour go?</h2>
+<p><strong>In this example, 25 minutes passed before sleep, 20 minutes went to a night waking and 15 minutes passed after the last awakening.</strong> Add those together and you have 60 minutes awake within an eight-hour window.</p>
+<div class="table-wrap"><table class="compare-table"><caption>One fictional night from 10:30 p.m. to 6:30 a.m.</caption>
+<thead><tr><th scope="col">Time</th><th scope="col">What happened</th><th scope="col">Minutes awake</th></tr></thead>
+<tbody>
+<tr><th scope="row">10:30 to 10:40 p.m.</th><td>Read in bed</td><td>10</td></tr>
+<tr><th scope="row">10:40 to 10:55 p.m.</th><td>Lights out, waiting to fall asleep</td><td>15</td></tr>
+<tr><th scope="row">10:55 p.m. to 3 a.m.</th><td>First stretch of sleep</td><td>0</td></tr>
+<tr><th scope="row">3 to 3:20 a.m.</th><td>Woke up warm, got water and settled again</td><td>20</td></tr>
+<tr><th scope="row">3:20 to 6:15 a.m.</th><td>Second stretch of sleep</td><td>0</td></tr>
+<tr><th scope="row">6:15 to 6:30 a.m.</th><td>Awake before the alarm</td><td>15</td></tr>
+</tbody></table></div>
+<p>To check by hand, multiply eight hours by 60 to get 480 minutes. Subtract the 60 minutes awake. That leaves 420 minutes, or seven hours asleep.</p>
+<p>You can check the same answer by adding the two stretches of sleep. The first lasted four hours and five minutes. The second lasted two hours and 55 minutes. The extra five minutes in the first stretch neatly fill the five-minute gap in the second.</p>
+
+<h2 id="start">Does reading in bed count as time spent falling asleep?</h2>
+<p><strong>For this calculator, include reading in the first awake box if your clock starts when you get into bed.</strong> If you’re recording sleep onset latency separately, the <a href="../dreamz-science.html">Dreamz overview of sleep measurements</a> uses lights out as the starting point. <a href="#ref-1">[1]</a></p>
+<p>In the example, you spent 25 minutes in bed before you fell asleep. Only 15 of those minutes came after you put the book down. If you entered 25 minutes and then added another ten for reading, you’d take those ten minutes away twice.</p>
+<p>Try changing the starting point to lights out. The window now runs from 10:40 p.m. to 6:30 a.m., or seven hours and 50 minutes. Enter 15 minutes before sleep, 20 during the night and 15 after waking. You still get seven hours asleep. Changing the starting point works as long as you change the first deduction with it.</p>
+
+<h2 id="waking">How do I count several wake-ups or a trip out of bed?</h2>
+<p><strong>Add up the time you remember being awake between stretches of sleep.</strong> Count each interruption from the moment you woke until you think you fell asleep again. If you spent part of that interval out of bed, it’s already included.</p>
+<p>Say you woke at 3 a.m., spent five minutes getting water and lay awake for another 15 minutes. Enter 20 minutes. If you also woke for ten minutes earlier in the night, enter 30 for the whole night.</p>
+<p>Now compare two nights with two wake-ups each. On the first night, each lasted about five minutes. On the second, one lasted five minutes and the other lasted 40. With everything else equal, the second night has 35 fewer minutes of sleep. That difference disappears if you only look at the number of wake-ups.</p>
+<p>If you remember waking up hot but missed the time, try a range. With the original eight-hour example, changing the middle entry from ten to 30 minutes moves the result from seven hours and ten minutes to six hours and 50 minutes. You can keep both estimates without choosing an exact time you don’t remember.</p>
+
+<h2 id="morning">What if I wake before the alarm and fall asleep again?</h2>
+<p><strong>Use the last time you woke and stayed awake as your final awakening.</strong> Any earlier awake period followed by more sleep belongs in the middle entry.</p>
+<p>Imagine waking at 5:50 a.m., dozing off again at 6 and waking for good at 6:20. You get up at 6:30. Add ten minutes to your overnight interruptions and enter ten minutes after final waking. Counting the entire 40 minutes from 5:50 to 6:30 as awake would erase the 20 minutes you spent asleep.</p>
+<p>The same rule works if you sleep during the day after a night shift. Start with the elapsed length of that sleep period and follow the events in order. Your final awakening might happen at four in the afternoon.</p>
+
+<h2 id="tracker">Why does my sleep tracker show a different total?</h2>
+<p><strong>Compare the start and end times first, then check how each record counts the awake periods.</strong> Two totals alone can’t tell you which minutes differ. Open the timeline for one night and work through it from left to right.</p>
+<ol>
+<li><strong>Find the first timestamp.</strong> Does it match when you got into bed, switched off the lamp or first fell asleep?</li>
+<li><strong>Look for durations.</strong> If the app gives only a wake-up time, leave its length unknown until you have another clue.</li>
+<li><strong>Find the last timestamp.</strong> If the record ends at 6:15 and you stayed awake until getting up at 6:30, those last 15 minutes already fall outside the app’s window.</li>
+</ol>
+<p>For example, the <a href="../dreamz-faq.html">Dreamz FAQ</a> lists time to fall asleep, wake-up times and skin temperature changes among the app’s statistics. The <a href="../what-is-dreamz.html">product guide</a> describes heart rate, movement and skin temperature sensing. The calculator here uses only the times you enter. It doesn’t reproduce the app’s calculations. <a href="#ref-2">[2]</a> <a href="#ref-3">[3]</a></p>
+<p>If a difference remains, write down the exact interval you’re wondering about. “I was reading from 10:30 to 10:40. Does that count toward my total?” gives a support team something specific to check.</p>
+
+<h2 id="faq">FAQ</h2>
+<h3>Is eight hours in bed always eight hours of sleep?</h3>
+<p>Only if you slept for the whole interval. Subtract the time you spent awake within that window.</p>
+<h3>How much sleep is eight hours in bed with 45 minutes awake?</h3>
+<p>Seven hours and 15 minutes, assuming the 45 minutes include all your awake time.</p>
+<h3>Should I subtract reading time again if I included it before sleep?</h3>
+<p>No. Add reading and waiting for sleep together once if you started counting when you got into bed.</p>
+<h3>Can I calculate total sleep from the number of wake-ups?</h3>
+<p>You also need an estimate of how long each one lasted and how much time you spent awake at the beginning and end.</p>
+<h3>Can the calculator tell me if I slept well?</h3>
+<p>It estimates duration only. How rested you feel is a separate question.</p>
+
+<h2 id="sources">Sources</h2>
+<ol class="sources">
+<li id="ref-1">Dreamz. <a href="https://dreamz.rest/dreamz-science.html" rel="noopener">Science and evidence, how sleep improvement is measured</a>.</li>
+<li id="ref-2">Dreamz. <a href="https://dreamz.rest/dreamz-faq.html" rel="noopener">Companion app FAQ</a>.</li>
+<li id="ref-3">Dreamz. <a href="https://dreamz.rest/what-is-dreamz.html" rel="noopener">What Is Dreamz? The Smart Sleep Mask, Explained</a>.</li>
+</ol>
+<p class="disclaimer">This article is for general information and is not medical advice. Dreamz is a wellness device, not a medical device. It is not intended to diagnose, treat, cure or prevent any disease. Talk to a qualified healthcare professional about persistent sleep problems.</p>

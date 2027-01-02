@@ -1,0 +1,18 @@
+{
+  "slug":"time-in-bed-vs-time-asleep",
+  "title":"Time in Bed vs. Time Asleep | Sleep Time Calculator",
+  "h1":"Eight Hours in Bed,",
+  "h1_em":"Seven Hours Asleep?",
+  "description":"Use a sleep time calculator to subtract time spent falling asleep, night waking and early morning wakefulness. See how to check a sleep tracker’s total.",
+  "card_title":"Why Eight Hours in Bed Can Mean Seven Hours Asleep",
+  "card_excerpt":"Where did that hour go? Try the calculator and see how bedtime reading, a 3 a.m. wake-up and a slow morning change your total.",
+  "category":"Sleep technology",
+  "published":"2027-01-01",
+  "breadcrumb_name":"Time in bed vs. time asleep",
+  "llms_title":"Why eight hours in bed can mean seven hours asleep",
+  "llms_summary":"interactive sleep duration calculator with an overnight timeline, a worked example and a checklist for comparing tracker totals",
+  "keywords":"time in bed vs time asleep, sleep time calculator, total sleep time, night waking, sleep tracker",
+  "tags":["Sleep tracking","Night waking","Sleep time"],
+  "toc":{"calculator":"Sleep time calculator","timeline":"An eight-hour night","start":"Bedtime and lights out","waking":"Night waking","morning":"Early mornings","tracker":"Compare your tracker"},
+  "related":[{"href":"smart-sleep-mask-vs-sleep-tracker.html","label":"Masks and trackers"},{"href":"does-dreamz-read-brain-waves.html","label":"How the sensors work"}]
+}
