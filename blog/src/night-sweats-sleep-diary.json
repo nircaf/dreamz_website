@@ -1,0 +1,38 @@
+{
+  "slug": "night-sweats-sleep-diary",
+  "title": "Night Sweats Sleep Diary | A 7-Night Template",
+  "h1": "How Do I Track Night Sweats and Wake-Ups?",
+  "h1_em": "A Seven-Night Sleep Diary",
+  "description": "Copy a seven-night sleep diary for night sweats. Log what you remember, compare wake-ups with a sleep tracker and summarize a week with missing entries.",
+  "card_excerpt": "A copyable diary and a worked example for the mornings when you remember waking up hot but can’t say exactly when.",
+  "category": "Menopause and sleep",
+  "published": "2026-12-29",
+  "breadcrumb_name": "Night sweats diary",
+  "llms_title": "How to keep a seven-night sleep diary for night sweats",
+  "llms_summary": "a copyable template, a fictional week of wake-ups, how to count missing nights and how to compare notes with tracker readings",
+  "keywords": "night sweats diary, sleep diary template, night waking, menopause sleep tracker",
+  "tags": [
+    "Night sweats",
+    "Sleep diary",
+    "Sleep tracking"
+  ],
+  "meta_topics": "Night waking",
+  "toc": {
+    "start": "Choose a question",
+    "template": "Copy the diary",
+    "example": "A worked week",
+    "count": "Count nights",
+    "tracker": "Compare tracker readings",
+    "summary": "Write a summary"
+  },
+  "related": [
+    {
+      "href": "why-wake-up-3am-perimenopause.html",
+      "label": "Waking at 3 a.m."
+    },
+    {
+      "href": "does-dreamz-read-brain-waves.html",
+      "label": "Dreamz sensors"
+    }
+  ]
+}
