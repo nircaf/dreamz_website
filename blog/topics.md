@@ -41,9 +41,13 @@ Pillars: Menopause & sleep · Falling (back) asleep · Sleep science · Sleep ne
 - [ ] Transcranial Stimulation for Sleep: tDCS, tACS, CES and taVNS Explained | Sleep neurotechnology | pillar |
 - [ ] tDCS vs tACS: What's the Difference? | Sleep neurotechnology | |
 - [ ] Closed-Loop vs Open-Loop Sleep Stimulation | Sleep neurotechnology | |
-- [ ] Reading the Research: What Sleep-Stimulation Studies Do and Don't Show | Sleep neurotechnology | |
 
 ## Published
+- [x] Eight Hours in Bed, Seven Hours Asleep? | time-in-bed-vs-time-asleep | 2027-01-01
+- [x] Why Does My Sleep Mask Let Light In? How to Find the Gap | sleep-mask-light-leaks | 2026-12-31
+- [x] Who Can See My Sleep Data When I Use Dreamz? | who-can-see-my-dreamz-sleep-data | 2026-12-30
+- [x] How Do I Track Night Sweats and Wake-Ups? A Seven-Night Sleep Diary | night-sweats-sleep-diary | 2026-12-29
+- [x] Reading the Research: What Sleep-Stimulation Studies Do and Don't Show | how-to-read-sleep-stimulation-studies | 2026-12-28
 
 - [x] How Do I Get My Dreamz Sleep Data Before Deleting My Account? | request-dreamz-sleep-data-before-account-deletion | 2026-12-27
 - [x] How Much Does the Dreamz Sleep Mask Cost After the Deposit? | dreamz-sleep-mask-deposit-vs-full-payment | 2026-12-26

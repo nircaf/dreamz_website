@@ -1,0 +1,17 @@
+{
+  "slug":"who-can-see-my-dreamz-sleep-data",
+  "title":"Who Can See My Sleep Data? Dreamz Privacy Explained",
+  "h1":"Who Can See My Sleep Data",
+  "h1_em":"When I Use Dreamz?",
+  "description":"Check what Dreamz says about sharing sleep data with employers, insurers, service providers and researchers, plus what to ask before linking another app.",
+  "card_excerpt":"Can your employer see your wake-ups? Find out who can process sleep records and what to check before sharing a screenshot or linking an app.",
+  "category":"Sleep technology",
+  "published":"2026-12-30",
+  "breadcrumb_name":"Sleep data privacy",
+  "llms_title":"Who can see my Dreamz sleep data?",
+  "llms_summary":"Dreamz policy on employers, insurers, service providers, external research consent and connected apps",
+  "keywords":"sleep tracker privacy, Dreamz sleep data, employer access, sleep app permissions, biometric data",
+  "tags":["Privacy","Sleep technology","App permissions"],
+  "toc":{"records":"What the app shows","employer":"Employers and insurers","providers":"Service providers","research":"Research consent","apps":"Connected apps","check":"Before you share"},
+  "related":[{"href":"request-dreamz-sleep-data-before-account-deletion.html","label":"Request your sleep records"},{"href":"does-dreamz-read-brain-waves.html","label":"How the sensors work"}]
+}
