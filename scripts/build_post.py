@@ -26,8 +26,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = 'https://dreamz.rest'
-DEFAULT_IMG = f'{SITE}/Photos/Brand/Social/Logo_social_share_1200x630.png'
-DEFAULT_IMG_ALT = 'Dreamz logo: three soft black waves meeting in a deep violet centre'
+DEFAULT_IMG = f'{SITE}/Photos/Lifestyle/Sleep/mask_bed_hero.jpg'
+DEFAULT_IMG_ALT = 'Side sleeper wearing a black Dreamz mask on a white pillow'
 WORDS_PER_MIN = 230
 
 EXTRA_CSS = '''<style>
@@ -48,18 +48,14 @@ EXTRA_CSS = '''<style>
   .article-body .disclaimer { font-size: 0.85rem; border-top: 1px solid rgba(11,11,16,0.1); padding-top: 1.4rem; margin-top: 2.4rem; }
 </style>'''
 
-HERO_SVG = '''<svg width="220" height="220" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <circle cx="110" cy="110" r="88" stroke="rgba(91, 43, 214,0.18)" stroke-width="1"/>
-        <circle cx="110" cy="110" r="60" stroke="rgba(15, 138, 131,0.22)" stroke-width="1"/>
-        <path d="M24 110 Q46 70 68 110 Q90 150 112 110 Q134 70 156 110 Q178 150 196 110" stroke="rgba(15, 138, 131,0.7)" stroke-width="1.5" fill="none"/>
-        <path d="M40 150 Q75 140 110 150 Q145 160 180 150" stroke="rgba(91, 43, 214,0.3)" stroke-width="1" fill="none"/>
-        <circle cx="110" cy="110" r="5" fill="rgba(91, 43, 214,0.5)"/>
-      </svg>'''
+def photo(meta, *, card=False):
+    src = meta.get('image', DEFAULT_IMG)
+    if src.startswith(SITE + '/'):
+        src = ('' if card else '../') + src[len(SITE) + 1:]
+    alt = '' if card else meta.get('image_alt', DEFAULT_IMG_ALT)
+    loading = 'lazy' if card else 'eager'
+    return f'<img src="{esc(src)}" alt="{esc(alt)}" loading="{loading}" style="width:100%;height:100%;object-fit:cover">'
 
-CARD_SVG = '''<svg class="post-card-visual" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <circle cx="50" cy="50" r="40" stroke="white" stroke-width="1.5"/>
-            <path d="M20 50 Q35 30 50 50 Q65 70 80 50" stroke="white" stroke-width="2" fill="none"/>
-          </svg>'''
 
 SITE_NAV = ('<a href="../index.html">Home</a> <a href="../what-is-dreamz.html">What is Dreamz?</a> '
             '<a href="../how-it-works.html">How it works</a> <a href="../the-loop.html">The loop</a> '
@@ -192,8 +188,6 @@ def build_page(meta, body):
 <meta property="og:site_name" content="Dreamz">
 <meta property="og:locale" content="en_US">
 <meta property="og:image" content="{img}">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="{esc(img_alt)}">
 <meta property="article:published_time" content="{pub}">
 <meta property="article:modified_time" content="{mod}">
@@ -240,8 +234,8 @@ def build_page(meta, body):
         <div class="article-meta-item">{esc(meta.get('meta_topics', meta['category']))}</div>
       </div>
     </div>
-    <div class="article-hero-visual" aria-hidden="true">
-      {HERO_SVG}
+    <div class="article-hero-visual">
+      {photo(meta)}
     </div>
   </header>
 
@@ -309,7 +303,7 @@ def update_index(meta, mins):
     card = f'''    <a href="{href}" class="post-card reveal">
       <div class="post-card-image">
         <div class="post-card-image-inner">
-          {CARD_SVG}
+          {photo(meta, card=True)}
         </div>
       </div>
       <div class="post-card-body">
@@ -356,6 +350,8 @@ def update_index(meta, mins):
     posts = [x for x in blog.get('blogPost', []) if x.get('@id') != entry['@id']]
     blog['blogPost'] = [entry] + posts
     s = s[:m.start(2)] + '\n' + json.dumps(data, indent=2, ensure_ascii=False) + '\n' + s[m.end(2):]
+    count = s.count('class="post-card reveal"') + s.count('class="featured-card reveal"')
+    s = re.sub(r'\d+ articles across', f'{count} articles across', s)
     p.write_text(s)
 
 

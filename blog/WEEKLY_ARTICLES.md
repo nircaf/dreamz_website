@@ -89,6 +89,8 @@ Title style for new topics: see the note at the top of `blog/topics.md`.
 
 ## 3. Metadata: `blog/src/<slug>.json`
 
+Choose a relevant photo from Photos for each post. Set image to its absolute https://dreamz.rest/ URL and image_alt to a short description. Check the card and header crops on mobile and desktop.
+
 Copy `blog/src/alternatives-to-ces-for-insomnia.json` and fill in:
 - `slug`: lowercase-hyphenated main query, **no year**.
 - `title`: ≤ 60 chars, ends with ` | Dreamz`. `h1` (+ optional `h1_em` for the italic second line).
